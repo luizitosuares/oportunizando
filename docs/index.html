@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -14,16 +15,20 @@
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Poppins,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .app{display:flex;flex-direction:column;height:100dvh;max-width:820px;margin:0 auto;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-header{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line)}
-header b{font:800 20px "League Spartan",Impact,system-ui,sans-serif;text-transform:uppercase;color:var(--head);display:block;line-height:1}
-header small{color:var(--mute);font-size:12px}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;border-bottom:3px solid var(--gold)}
+header>div{min-width:0}
+header b{white-space:nowrap;font:800 17px "League Spartan",Impact,system-ui,sans-serif;text-transform:uppercase;color:var(--head);display:block;line-height:1}
+header small{color:var(--mute);font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
 header .sp{flex:1}
-.hb{font:inherit;font-size:13px;font-weight:700;background:var(--soft);color:var(--head);border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+.hb{font:inherit;font-size:12.5px;font-weight:700;background:var(--soft);color:var(--head);border:0;border-radius:999px;padding:6px 8px 6px 14px;cursor:pointer;white-space:nowrap;display:flex;align-items:center;gap:8px;min-height:40px;flex:none}
+.hb .n{display:none}@media (max-width:430px){.hb .w{display:none}.hb .n{display:inline}}
+@media (max-width:380px){header b{font-size:15px}}
+.cnt{background:var(--acc);color:var(--onacc);border-radius:999px;min-width:24px;padding:1px 7px;font-size:12px;text-align:center}
 #feed{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
 .m{display:flex;gap:10px;max-width:100%}
 .m.u{justify-content:flex-end}
 .av{flex:none;width:34px;height:34px}
-.bub{background:var(--card);border:1px solid var(--line);border-radius:4px 20px 20px 20px;padding:12px 16px;max-width:min(92%,640px);white-space:pre-wrap;overflow-wrap:anywhere}
+.bub{font-size:15.5px;background:var(--card);border:1px solid var(--line);border-radius:4px 20px 20px 20px;padding:12px 16px;max-width:min(92%,640px);white-space:pre-wrap;overflow-wrap:anywhere}
 .m.u .bub{background:var(--acc);color:var(--onacc);border-color:var(--acc);border-radius:20px 4px 20px 20px;font-weight:600}
 .bub.w{white-space:normal;width:100%;max-width:100%;background:transparent;border:0;padding:0}
 .dots i{display:inline-block;width:7px;height:7px;margin-right:4px;border-radius:50%;background:var(--mute);animation:bl 1s infinite}
@@ -31,26 +36,36 @@ header .sp{flex:1}
 @keyframes bl{0%,60%,100%{opacity:.25}30%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.dots i{animation:none}#feed{scroll-behavior:auto}}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding-left:44px}
-.chip{font:inherit;font-size:14px;font-weight:600;background:var(--card);color:var(--head);border:1.5px solid var(--gold);border-radius:999px;padding:7px 15px;cursor:pointer}
+.chip{font:inherit;font-size:14px;font-weight:600;background:var(--card);color:var(--head);border:1.5px solid var(--gold);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
 .chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
 .chip.go{background:var(--gold);color:#2a0f4a;border-color:var(--gold)}
-.card{background:var(--card);border:1px solid var(--line);border-left:7px solid var(--gold);border-radius:16px;padding:12px 15px;margin:0 0 10px}
-.card.urg{border-left-color:var(--hot)}
-.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:flex-start}
-.card h3{margin:0;font:800 18px/1.15 "League Spartan",system-ui,sans-serif;text-transform:uppercase;color:var(--head)}
-.days{font-weight:700;font-size:12px;background:var(--acc);color:var(--onacc);border-radius:999px;padding:2px 11px;white-space:nowrap}
-.urg .days{background:var(--hot);color:var(--onhot)}
-.meta{font-size:13px;color:var(--mute);margin:2px 0 6px}
-.card p{margin:0}.why{margin:7px 0!important;padding:6px 10px;background:var(--soft);border-radius:10px;font-size:14px}
-.card small{display:block;color:var(--mute);font-size:12px;margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:0 0 10px;display:flex;flex-direction:column;gap:8px}
+.card.urg{border-color:var(--hot)}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{font-size:12px;font-weight:700;color:var(--head);background:var(--soft);border-radius:999px;padding:3px 11px}
+.days{font-weight:700;font-size:13px;color:var(--head);border:1.5px solid var(--gold);border-radius:999px;padding:2px 11px;white-space:nowrap}
+.urg .days{background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+.card h3{margin:0;font:800 19px/1.2 "League Spartan",system-ui,sans-serif;color:var(--head);text-wrap:balance}
+.meta{font-size:13px;color:var(--mute);margin:0}
+.desc{margin:0;font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.desc.open{display:block;-webkit-line-clamp:unset}
+.why{margin:0;padding:7px 11px;background:var(--soft);border-radius:12px;font-size:13.5px}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.btn{background:var(--gold);color:#2a0f4a;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:700;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.src{font-size:12px;color:var(--mute);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card small{color:var(--mute);font-size:12px}
 a{color:var(--head);font-weight:700}
-.stl{display:block;margin-top:7px;font-size:13px;font-weight:600}.stl select{font:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:3px 8px;margin-left:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.st{font:inherit;font-size:13px;font-weight:600;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:8px 12px;min-height:40px}
 #kb{margin:0 16px 8px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
 #kb h2{margin:0 0 8px;font:800 18px "League Spartan",system-ui,sans-serif;text-transform:uppercase;color:var(--head)}
 .kan{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
 .col{background:var(--soft);border-radius:12px;padding:8px 10px}.col h3{margin:0 0 4px;font-size:14px;color:var(--head)}.col p{margin:4px 0;font-size:13px}
-.sug{display:flex;gap:8px;overflow-x:auto;padding:4px 16px}.sug .chip{white-space:nowrap;font-size:13px;border-color:var(--line)}
-form{display:flex;gap:8px;align-items:flex-end;margin:6px 16px 4px;padding:8px 8px 8px 16px;background:var(--card);border:1.5px solid var(--line);border-radius:26px}
+
+.lbl{align-self:center;font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}
+.sug{display:flex;gap:8px;overflow-x:auto;padding:4px 16px}.sug .chip{white-space:nowrap;font-size:13px;min-height:36px;padding:6px 14px;border-color:var(--line)}
+.kh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.kh h2{margin:0!important}
+form{display:flex;gap:8px;align-items:flex-end;margin:6px 16px 4px;box-shadow:0 2px 10px rgba(42,15,74,.12);padding:8px 8px 8px 16px;background:var(--card);border:1.5px solid var(--line);border-radius:26px}
 textarea{flex:1;resize:none;border:0;background:transparent;color:var(--ink);font:inherit;max-height:120px;outline:0;padding:6px 0}
 form:focus-within{border-color:var(--gold)}
 #send{width:42px;height:42px;border-radius:50%;border:0;background:var(--acc);color:var(--onacc);font-size:20px;font-weight:700;cursor:pointer}
@@ -62,19 +77,21 @@ button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(
 .alert{border-left:6px solid var(--hot);background:var(--soft);padding:6px 10px;border-radius:10px;margin:0 0 6px;font-size:14px}
 .kan2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.col small{color:var(--mute)}
 [hidden]{display:none!important}
+.pl{white-space:normal}.pl h4{margin:.9em 0 .25em;font-size:15px}.pl h4:first-child{margin-top:0}.pl ol,.pl ul{margin:.2em 0;padding-left:1.3em}.pl li{margin:.2em 0}.pl p{margin:.2em 0}
 </style>
 </head>
 <body>
 <div class="app">
 <header><svg class="av" viewBox="0 0 120 120" role="img" aria-label="Logo Oportunizando"><circle cx="60" cy="60" r="56" fill="#f7c948"/><circle cx="70" cy="56" r="46" style="fill:var(--bg)"/><circle cx="70" cy="56" r="38" fill="#4e2181"/><circle cx="70" cy="49" r="17" fill="#f7931e"/><rect x="63" y="64" width="14" height="10" rx="2" fill="#c9c9d6"/><circle cx="64" cy="47" r="2.3" fill="#2a0f4a"/><circle cx="76" cy="47" r="2.3" fill="#2a0f4a"/><path d="M64 53q6 6 12 0" stroke="#2a0f4a" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
 <div><b>Oportunizando</b><small id="stamp"></small></div><span class="sp"></span>
-<button class="hb" id="jb">Minha jornada (0)</button></header>
-<section id="kb" hidden><h2>Minha jornada</h2><div class="kan" id="kan"></div></section>
+<button class="hb" id="jb"><span class="w">Minha jornada</span><span class="n">Jornada</span> <span class="cnt">0</span></button></header>
+<section id="kb" hidden><div class="kh"><h2>Minha jornada</h2><button type="button" class="chip" id="kc">Fechar</button></div><div class="kan" id="kan"></div></section>
 <div id="feed" aria-live="polite"></div>
 <div class="sug" id="sug"></div>
-<form id="f"><textarea id="q" rows="1" placeholder="Pergunte sobre bolsas, estágios, cursos…" aria-label="Sua pergunta"></textarea><button id="send" aria-label="Enviar">↑</button></form>
+<form id="f"><textarea id="q" rows="1" placeholder="Escreva sua pergunta" aria-label="Sua pergunta"></textarea><button id="send" aria-label="Enviar">↑</button></form>
 <p class="foot">Confirme sempre prazo e requisitos no site oficial. Esta base é uma foto de 10/11/2026.</p>
 </div>
+<script src="config.js"></script>
 <script>
 var VERIF="2026-11-10";
 var D=[
@@ -139,12 +156,11 @@ var D=[
 ];
 var K={bolsa:"Bolsa ou intercâmbio",estagio:"Estágio",aprendiz:"Jovem Aprendiz",tecnico:"Cursos técnicos",acesso:"Entrar na graduação",pos:"Mestrado ou pós",emprego:"Trainee ou emprego",empreender:"Empreendedorismo",curso:"Cursos gratuitos"};
 var AF={publica:"Estudei em escola pública",negra:"Sou preto, pardo ou indígena",baixa:"Renda familiar baixa",pcd:"Tenho deficiência",mulher:"Sou mulher ou pessoa não binária"};
-var ST=["Acompanhar","A fazer","Fazendo","Concluído"],S={},P={obj:[]};
-var $=function(i){return document.getElementById(i)},feed=$("feed");
+var ST=["Acompanhar","A fazer","Fazendo","Concluído"],S={},S={},P={obj:[],af:[]};var $=function(i){return document.getElementById(i)},feed=$("feed");
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function days(f){var a=new Date();a.setHours(0,0,0,0);return Math.round((new Date(f+"T00:00:00")-a)/864e5)}
 function sc(){feed.scrollTop=feed.scrollHeight}
-$("stamp").textContent="Base verificada em 10/11/2026 · "+D.length+" oportunidades";
+$("stamp").textContent=D.length+" oportunidades · verificadas em 10/11";
 var AV='<svg class="av" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="#4e2181"/><circle cx="60" cy="52" r="22" fill="#f7931e"/><rect x="51" y="72" width="18" height="12" rx="3" fill="#c9c9d6"/><circle cx="52" cy="50" r="3" fill="#2a0f4a"/><circle cx="68" cy="50" r="3" fill="#2a0f4a"/><path d="M52 59q8 8 16 0" stroke="#2a0f4a" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
 function msg(w,h){var m=document.createElement("div");m.className="m "+w;m.innerHTML=(w==="a"?AV:"")+'<div class="bub">'+h+'</div>';feed.appendChild(m);sc();return m.lastChild}
 function say(h,cb,wide){var b=msg("a",'<span class="dots"><i></i><i></i><i></i></span>');setTimeout(function(){b.innerHTML=h;if(wide)b.className="bub w";sc();if(cb)cb(b)},450);return b}
@@ -153,10 +169,20 @@ function chips(opts,multi,done){var w=document.createElement("div");w.className=
 opts.forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=o[1];b.onclick=function(){if(multi){b.classList.toggle("on");var i=sel.indexOf(o[0]);i<0?sel.push(o[0]):sel.splice(i,1)}else{w.remove();me(o[1]);done(o[0])}};w.appendChild(b)});
 if(multi){var ok=document.createElement("button");ok.type="button";ok.className="chip go";ok.textContent="Pronto";ok.onclick=function(){if(!sel.length)return;w.remove();me(sel.map(function(v){return opts.filter(function(o){return o[0]===v})[0][1]}).join(", "));done(sel)};w.appendChild(ok)}
 feed.appendChild(w);sc()}
-function start(){P={obj:[],af:[]};say("Oi! Eu sou o <b>Oportunizando</b>. Mostro bolsas, estágios, cursos e vagas com prazo e link da fonte. Em que etapa você está?",function(){chips([["em","Ensino médio"],["grad","Cursando graduação"],["pos","Já me formei"]],0,function(v){P.niv=v;q2()})})}
-function q2(){say("O que você procura? Pode marcar mais de uma.",function(){chips(Object.keys(K).map(function(k){return[k,K[k]]}),1,function(v){P.obj=v;q4()})})}
-function q3(){say("Como está seu inglês?",function(){chips([[0,"Ainda não leio"],[1,"Leio com dificuldade"],[2,"Intermediário ou mais"]],0,function(v){P.ing=+v;q4()})})}
-function q4(){say("Algumas oportunidades reservam vagas para públicos específicos (cotas e programas afirmativos). Alguma destas se aplica a você? Pode marcar mais de uma. Uso isso só para destacar vagas: nada fica salvo.",function(){chips(Object.keys(AF).map(function(k){return[k,AF[k]]}).concat([["amplo","Ampla concorrência (sem cota)"],["nenhuma","Prefiro não responder"]]),1,function(v){P.af=v.filter(function(x){return x!=="nenhuma"&&x!=="amplo"});results()})})}
+var TEMAS=[{"id": "financas", "nome": "Finanças", "re": "financ|contabil|invest|bancari|mercado financeiro|mercado de capitais|tesouro|economia|fintech", "cargos": ["auxiliar financeiro", "analista financeiro júnior", "assistente de contabilidade"], "projeto": "monte o orçamento de uma família ou de um pequeno negócio e compare cenários", "zero": ["Educação financeira pessoal: orçamento, dívidas, juros e investimentos básicos", "Matemática financeira básica: porcentagem, juros simples e compostos", "Planilha: fórmulas básicas no Excel ou Google Planilhas", "Como funciona o sistema financeiro: bancos, bolsa e Tesouro Direto"], "medio": ["Contabilidade básica e demonstrações financeiras", "Excel intermediário: tabelas dinâmicas e funções de busca", "Matemática financeira aplicada: fluxo de caixa, VPL e TIR", "Produtos de investimento e noções de risco"], "avancado": ["Certificação da ANBIMA (CPA-10 ou CPA-20) para atender clientes em bancos", "Modelagem financeira e avaliação de empresas", "Excel avançado e Power BI", "Inglês técnico para ler relatórios e acompanhar o mercado"]}, {"id": "tecnologia", "nome": "Tecnologia e programação", "re": "programac|programador|software|desenvolvedor|desenvolvimento de sistemas|computac|cibersegur|\\bnuvem\\b|\\bcloud\\b|python|\\bti\\b|informatica|tecnologia da informacao", "cargos": ["estagiário de desenvolvimento", "suporte técnico", "analista de sistemas júnior"], "projeto": "publique no GitHub um site ou aplicativo pequeno que resolva um problema real", "zero": ["Lógica de programação: variáveis, condições e repetições", "Uma linguagem de entrada: Python ou JavaScript", "Como a internet funciona: navegador, servidor e banco de dados", "Noções de Git e GitHub"], "medio": ["HTML, CSS e JavaScript para criar páginas", "Banco de dados e SQL", "Git no dia a dia e trabalho em equipe", "Noções de testes e boas práticas de código"], "avancado": ["Estruturas de dados e algoritmos para processos seletivos", "Nuvem (AWS, Azure ou Google Cloud) e uma certificação de entrada", "Um framework: React, Node, Django ou outro", "Inglês técnico e contribuição em projeto aberto"]}, {"id": "dados", "nome": "Dados e inteligência artificial", "re": "\\bdados\\b|inteligencia artificial|\\bia\\b|machine|analytics|estatistic|power bi|\\bsql\\b|ciencia de dados", "cargos": ["estagiário de dados", "analista de BI júnior", "assistente de análise"], "projeto": "analise um conjunto de dados públicos (por exemplo, do IBGE) e publique as conclusões com gráficos", "zero": ["Pensamento com dados: o que é uma pergunta que dados respondem", "Planilhas: organizar, filtrar e criar gráficos", "Estatística básica: média, mediana e variação", "O que é IA e onde ela já aparece no dia a dia"], "medio": ["SQL para consultar bancos de dados", "Python com Pandas para análise", "Visualização: Power BI, Looker Studio ou Tableau", "Estatística: correlação, amostra e teste de hipótese"], "avancado": ["Machine learning: modelos, avaliação e limites", "Engenharia de dados e pipelines", "IA generativa e uso responsável", "Inglês técnico e portfólio com análises reais"]}, {"id": "saude", "nome": "Saúde", "re": "saude|enfermag|medic|farmac|odontolog|hospital|fisioter|nutri|biomed|psicolog", "cargos": ["auxiliar de saúde", "técnico de enfermagem", "agente comunitário de saúde"], "projeto": "acompanhe uma campanha de saúde da sua região e resuma o que aprendeu em uma página", "zero": ["Noções de anatomia e funcionamento do corpo", "Primeiros socorros e segurança do paciente", "Biossegurança e higiene", "Como é o sistema de saúde: SUS, hospitais, clínicas e atenção básica"], "medio": ["Cursos técnicos: enfermagem, análises clínicas, radiologia, saúde bucal", "Ética e sigilo profissional", "Comunicação com pacientes e famílias", "Registros e prontuário"], "avancado": ["Estágio supervisionado e residência", "Pesquisa e saúde baseada em evidências", "Especialização na área que você quer seguir", "Inglês para ler artigos científicos"]}, {"id": "direito", "nome": "Direito", "re": "direito|juridic|advoca|tribunal|\\boab\\b|justica|defensoria|paralegal", "cargos": ["estagiário de direito", "assistente jurídico", "paralegal"], "projeto": "escolha uma decisão judicial pública e escreva um resumo de uma página com a sua análise", "zero": ["Noções de Constituição e direitos fundamentais", "Como funciona a justiça: tribunais, Ministério Público e Defensoria", "Leitura de textos jurídicos simples", "Escrita clara e argumentação"], "medio": ["Direito civil, penal e trabalhista: o básico de cada um", "Pesquisa de leis e jurisprudência", "Redação de petições e pareceres simples", "A rotina de um escritório ou órgão público"], "avancado": ["Preparação para estágios em tribunais e Ministério Público", "Exame da OAB e concursos jurídicos", "Especialização na área que você quer seguir", "Inglês jurídico"]}, {"id": "educacao", "nome": "Educação", "re": "pedagog|licenciatura|docencia|professor|magisterio|educacao basica|alfabetiza", "cargos": ["monitor", "auxiliar de turma", "estagiário de pedagogia"], "projeto": "prepare e ministre uma oficina curta para colegas ou para a comunidade", "zero": ["Como as pessoas aprendem: noções de psicologia da educação", "Etapas da educação básica e a Base Nacional Comum Curricular", "Como planejar uma aula simples", "Comunicação e oratória"], "medio": ["Didática e avaliação da aprendizagem", "Ferramentas digitais para ensinar", "Inclusão e educação especial: noções", "Monitoria ou estágio em escola"], "avancado": ["Licenciatura e residência pedagógica", "Especialização ou mestrado em educação", "Pesquisa e extensão na universidade", "Concursos para professor"]}, {"id": "marketing", "nome": "Marketing e comunicação", "re": "marketing|publicidade|comunicac|jornalis|midias sociais|redes sociais|vendas", "cargos": ["estagiário de marketing", "assistente de comunicação", "social media júnior"], "projeto": "crie e gerencie por 30 dias o perfil de um negócio local ou projeto e relate os resultados", "zero": ["O que é marketing: público, oferta e comunicação", "Redes sociais: como cada uma funciona", "Escrita para internet", "Noções de design simples com ferramentas gratuitas"], "medio": ["Marketing digital: tráfego, SEO e e-mail", "Métricas: alcance, cliques e conversão", "Planejamento de conteúdo", "Atendimento e vendas"], "avancado": ["Google Analytics e anúncios (as plataformas oferecem certificações gratuitas)", "Estratégia de marca e planejamento de campanha", "Dados e relatórios de desempenho", "Inglês e portfólio de campanhas"]}, {"id": "design", "nome": "Design e criatividade", "re": "design|criativ|ilustr|audiovisual|fotograf|\\bmoda\\b|arquitetura|\\barte\\b|artes visuais", "cargos": ["estagiário de design", "assistente de criação", "designer júnior"], "projeto": "refaça a identidade visual de uma marca local e monte um estudo de caso do processo", "zero": ["Fundamentos: cor, tipografia e composição", "Ferramentas gratuitas: Canva e Figma", "Referências: observe bons projetos e anote o que funciona", "Como montar um briefing simples"], "medio": ["Figma e design de interfaces", "Identidade visual", "Edição de imagem e vídeo", "Portfólio online"], "avancado": ["UX: pesquisa com usuários e testes", "Design system e prototipação", "Motion e vídeo", "Portfólio com estudos de caso e inglês"]}, {"id": "negocios", "nome": "Administração e negócios", "re": "administrac|gestao|empreend|negocio|logistica|recursos humanos|\\brh\\b|\\bmei\\b|lideranca", "cargos": ["auxiliar administrativo", "estagiário de administração", "assistente de RH"], "projeto": "organize os processos e o fluxo de caixa de um pequeno negócio e documente as melhorias", "zero": ["Noções de administração: planejar, organizar, dirigir e controlar", "Educação financeira para negócios", "Como abrir um MEI", "Atendimento e comunicação"], "medio": ["Planilhas e controle de caixa", "Gestão de projetos: noções", "Vendas e atendimento", "Processos e rotinas administrativas"], "avancado": ["Gestão de pessoas e liderança", "Planejamento estratégico", "Indicadores e dados", "Certificação em gestão de projetos e inglês"]}, {"id": "engenharia", "nome": "Engenharia e indústria", "re": "engenharia|industri|mecanic|eletric|eletron|automac|manutenc|construcao|\\bcivil\\b|petroleo|energia", "cargos": ["auxiliar técnico", "estagiário de engenharia", "técnico de manutenção"], "projeto": "projete e documente uma melhoria simples em um processo ou equipamento, com desenhos e custos", "zero": ["Matemática e física básicas", "Desenho técnico e leitura de projetos", "Segurança no trabalho", "Como funciona uma fábrica ou uma obra"], "medio": ["Cursos técnicos: mecânica, elétrica, eletrônica e automação", "Excel e CAD", "Qualidade e manutenção", "Normas de segurança (NRs)"], "avancado": ["CAD, CAE e simulação (SolidWorks, AutoCAD)", "Automação e controle", "Gestão de projetos e processos industriais", "Inglês técnico"]}, {"id": "ambiente", "nome": "Meio ambiente e agro", "re": "ambient|agro|agropec|sustentab|florest|\\brural\\b|zootecn|agricult|biologia", "cargos": ["auxiliar técnico agrícola", "estagiário de meio ambiente", "técnico ambiental"], "projeto": "faça um diagnóstico ambiental de um espaço da sua comunidade, com fotos e propostas", "zero": ["Noções de ecologia e sustentabilidade", "Como funciona o agronegócio e a agricultura familiar", "Legislação ambiental: o básico", "Uso da água e do solo"], "medio": ["Cursos técnicos: agropecuária, meio ambiente e florestas", "Georreferenciamento e mapas", "Boas práticas e certificações", "Gestão de resíduos"], "avancado": ["Licenciamento ambiental", "Dados e sensoriamento remoto", "Gestão rural e cadeias produtivas", "Pós-graduação e pesquisa em sustentabilidade"]}, {"id": "turismo", "nome": "Turismo e gastronomia", "re": "turismo|hotel|gastronom|cozinha|alimentos|hospitalidade", "cargos": ["auxiliar de cozinha", "recepcionista", "estagiário de turismo"], "projeto": "monte um roteiro ou um cardápio completo, com custos e público, e peça opinião a quem trabalha na área", "zero": ["Noções de hospitalidade e atendimento", "Higiene e manipulação de alimentos", "Como funciona o turismo local", "Comunicação com clientes"], "medio": ["Cursos técnicos de cozinha, hospedagem e eventos", "Custos de cardápio e de eventos", "Idiomas: inglês e espanhol", "Vendas e reservas"], "avancado": ["Gestão hoteleira e de eventos", "Planejamento turístico", "Inglês fluente", "Estágios em redes de hotéis e restaurantes"]}],TM={};TEMAS.forEach(function(t){t.rx=new RegExp(t.re);TM[t.id]=t});
+var NV={zero:"começando do zero",medio:"com o básico",avancado:"com base sólida"};
+function start(){P={obj:[],af:P.af||[],amplo:P.amplo};say("Oi! Eu sou o <b>Oportunizando</b>. Escolha uma área e eu monto um caminho para você: o que aprender, cursos gratuitos, estágios e dicas para melhorar seu perfil. Primeiro, em que etapa você está?",function(){chips([["em","Ensino médio"],["grad","Cursando graduação"],["pos","Já me formei"]],0,function(v){P.niv=v;q2()})})}
+function q2(){P.tema=null;P.geral=false;say("Com o que você quer trabalhar ou aprender?",function(){chips(TEMAS.map(function(t){return[t.id,t.nome]}).concat([["outro","Outro tema"],["geral","Ainda não sei: mostrar tudo"]]),0,function(v){if(v==="geral"){geral();return}if(v==="outro"){P.esperaTema=true;say("Escreva o tema que você quer. Por exemplo: moda, esportes, música, segurança.");return}P.tema=v;q3()})})}
+function geral(){P.tema=null;P.done=true;P.geral=true;var L=[];D.forEach(function(d){if(d.n.indexOf(P.niv)<0)return;var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;var af=(d.af||[]).filter(function(a){return P.af.indexOf(a)>=0});L.push({d:d,dl:dl,a:af.length,w:af.length?["tem vaga ou critério afirmativo para o seu perfil"]:["serve para a sua etapa"]})});
+L.sort(function(a,b){return b.a-a.a||((a.dl===null?9e3:a.dl)-(b.dl===null?9e3:b.dl))});
+say("Sem problema, você não precisa escolher uma área agora. Estas são as oportunidades abertas para a sua etapa, das mais próximas do prazo:",function(){
+if(!L.length){say("Ainda não tenho oportunidades para essa etapa na base.",geralFim);return}
+say(L.slice(0,6).map(card).join(""),function(){if(L.length>6)chips([["m","Mostrar mais "+(L.length-6)]],0,function(){say(L.slice(6,18).map(card).join(""),null,1)});
+say('<div class="pl"><h4>Dicas para começar sem área definida</h4><ul><li>Abra duas ou três oportunidades que chamaram sua atenção e veja o que cada uma pede.</li><li>Marque as que você quer em "Minha jornada" para não perder o prazo.</li><li>Quando alguma área despertar interesse, escolha ela abaixo: eu monto o que aprender e as dicas de perfil.</li></ul></div>',geralFim,1)},1)})}
+function geralFim(){say("Quer escolher uma área agora ou mudar de etapa?",function(){chips([["tema","Escolher uma área"],["etapa","Mudar de etapa"]],0,function(v){v==="tema"?q2():start()})})}
+function acharTema(q){var n=norm(q);for(var i=0;i<TEMAS.length;i++)if(TEMAS[i].rx.test(n))return TEMAS[i];return null}
+function q3(){say("Quanto você já sabe sobre isso?",function(){chips([["zero","Ainda não sei nada"],["medio","Sei o básico"],["avancado","Tenho base e quero avançar"]],0,function(v){P.nv=v;plano()})})}
+function q4(){say("Algumas oportunidades reservam vagas para públicos específicos (cotas e programas afirmativos). Alguma destas se aplica a você? Pode marcar mais de uma. "+(window.CHAT_URL?"Uso isso para destacar vagas. Se você escrever uma pergunta, ela e este perfil vão para um serviço de IA que responde, e nada fica guardado.":"Uso isso só para destacar vagas: nada fica salvo.")+"",function(){chips(Object.keys(AF).map(function(k){return[k,AF[k]]}).concat([["amplo","Ampla concorrência (sem cota)"],["nenhuma","Prefiro não responder"]]),1,function(v){P.af=v.filter(function(x){return x!=="nenhuma"&&x!=="amplo"});results()})})}
 function gap(p){var n=p.obj.map(function(k){return K[k].toLowerCase()}).join(" ou ");if(p.obj.indexOf("estagio")>=0&&p.niv==="em")return"No ensino médio, estágio costuma ser só em curso técnico. Vale marcar também “Jovem Aprendiz” e “Cursos técnicos”.";if(p.obj.indexOf("estagio")>=0&&p.niv==="pos")return"Estágio, em geral, exige matrícula. Para quem já se formou, o caminho costuma ser trainee: marque “Trainee ou emprego”.";return"Ainda não tenho oportunidades de "+n+" para essa etapa na base."}
 function rank(p){var L=[];D.forEach(function(d){if(d.n.indexOf(p.niv)<0)return;var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;
 var s=0,w=[],m=p.obj.indexOf(d.k)>=0;if(m){s+=3;w.push("combina com o que você procura")}
@@ -169,21 +195,73 @@ return{M:L.filter(function(r){return r.m}),O:L.filter(function(r){return!r.m})}}
 function ckh(d,i){var e=jg(d)||{ck:[0,0,0,0,0]},n=nck(e);return'<details class="ck"><summary>Checklist da candidatura <b class="pg">'+n+'/5</b></summary><div class="bar"><i style="width:'+n*20+'%"></i></div>'+(CKS[d.k]||CKS.bolsa).map(function(c,j){return'<label><input type="checkbox" class="cb" data-i="'+i+'" data-j="'+j+'"'+(e.ck[j]?" checked":"")+"> "+c+"</label>"}).join("")+"</details>"}
 function card(r){var d=r.d,u=r.dl!==null&&r.dl<=7,i=D.indexOf(d);
 var t=d.lab?d.lab:r.dl===null?"Sem data definida":(r.dl===0?"Último dia hoje":(r.dl===1?"Falta 1 dia":"Faltam "+r.dl+" dias"));
-return'<article class="card'+(u?' urg':'')+'"><div class="top"><h3>'+esc(d.t)+'</h3><span class="days">'+t+'</span></div><p class="meta">'+esc(d.loc)+'</p><p>'+esc(d.x)+'</p>'+(r.w?'<p class="why">'+esc(r.w.join("; "))+'.</p>':'')+'<a href="'+d.u+'" target="_blank" rel="noopener">Abrir fonte: '+esc(d.s)+'</a><small>Confirme prazo, requisitos e critérios de cota no site oficial.</small><label class="stl">Minha jornada <select class="st" data-i="'+i+'">'+ST.map(function(o){return"<option"+(((jg(d)||{}).st||"Acompanhar")===o?" selected":"")+">"+o+"</option>"}).join("")+'</select></label>'+ckh(d,i)+'</article>'}
-function results(){var R=rank(P),top=R.M.slice(0,5);
-var intro=R.M.length?"Achei <b>"+R.M.length+"</b> que combinam com você. As mais próximas do prazo e do seu perfil:":gap(P);
+return'<article class="card'+(u?' urg':'')+'"><div class="ch"><span class="tag">'+esc(K[d.k]||"")+'</span><span class="days">'+t+'</span></div><h3>'+esc(d.t)+'</h3><p class="meta">'+esc(d.loc)+'</p><p class="desc" tabindex="0" role="button" aria-expanded="false">'+esc(d.x)+'</p>'+(r.w?'<p class="why">'+esc(r.w.join("; "))+'.</p>':'')+'<div class="act"><a class="btn" href="'+d.u+'" target="_blank" rel="noopener">Abrir fonte</a><select class="st" aria-label="Minha jornada" data-i="'+i+'">'+ST.map(function(o){return"<option"+(((jg(d)||{}).st||"Acompanhar")===o?" selected":"")+">"+o+"</option>"}).join("")+'</select></div>'+ckh(d,i)+'<small>Fonte: '+esc(d.s)+'. Confirme prazo, requisitos e critérios de cota no site oficial.</small></article>'}
+function results(re){if(P.tema){plano(re);return}if(!P.obj.length){geral();return}P.done=true;var R=rank(P),top=R.M.slice(0,5);
+var intro=R.M.length?"Achei <b>"+R.M.length+"</b> que combinam com você. As mais próximas do prazo e do seu perfil:":gap(P);if(re)intro="Atualizei a lista para o seu perfil. "+intro;
 say(intro,function(){if(!R.M.length&&!R.O.length)return;
 say(top.concat(R.M.length?[]:R.O.slice(0,3)).map(card).join(""),function(){
 var more=R.M.slice(5);if(more.length){chips([["m","Mostrar mais "+more.length]],0,function(){say(more.map(card).join(""),null,1)})}
-say("Quer ajustar? Pergunte o que quiser ou escolha uma opção abaixo.")},1)})}
+say(re?"Quer mudar mais alguma coisa? Use os botões abaixo ou escreva o que quiser.":"Se alguma vaga for para um público específico, escreva, por exemplo, “estudei em escola pública” e eu destaco as que têm cota.")},1)})}
+function dicas(t,nv){var c=t.cargos.join(", "),e=P.niv==="em"?"Já busque vagas de Jovem Aprendiz e cursos técnicos ligados à área.":(P.niv==="pos"?"Já busque trainee ou vagas de entrada: pesquise por "+c+".":"Já busque estágio: pesquise por "+c+".");
+if(nv==="zero")return["Conheça a área: veja o que fazem "+c+".","Comece pela base e conclua pelo menos um curso gratuito com certificado (veja abaixo).","Converse com duas pessoas da área e pergunte como é o dia a dia.","Guarde o que aprender em um caderno ou documento: ele vira seu portfólio."];
+if(nv==="medio")return["Atualize currículo e LinkedIn com os cursos concluídos.",e,"Faça um projeto prático: "+t.projeto+".","Treine as etapas de seleção: testes online e entrevista em vídeo."];
+return["Mire as vagas mais avançadas da área: "+c+", trainee ou programas de entrada.","Busque uma certificação ou formação complementar (veja a lista acima).","Mostre o que sabe: "+t.projeto+".","Planeje a formação seguinte: especialização, mestrado ou bolsa."]}
+function pl(t){var nv=P.nv,li=function(a){return a.map(function(s){return"<li>"+esc(s)+"</li>"}).join("")};
+return'<div class="pl"><h4>O que aprender</h4><ol>'+li(t[nv])+'</ol></div>'}
+function plDicas(t){var nv=P.nv;return'<div class="pl"><h4>Dicas para melhorar seu perfil em '+esc(t.nome.toLowerCase())+'</h4><ul>'+dicas(t,nv).map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+'</ul></div>'}
+function temaOk(d,t){return Array.isArray(d.temas)?d.temas.indexOf(t.id)>=0:t.rx.test(norm(d.t+" "+d.x))}
+function isCurso(x){return["curso","tecnico","acesso"].indexOf(x.d.k)>=0}
+function temaLista(t){var L=[];D.forEach(function(d){var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;if(d.n.indexOf(P.niv)<0)return;if(!temaOk(d,t))return;
+var af=(d.af||[]).filter(function(a){return P.af.indexOf(a)>=0}),w=["é da área de "+t.nome.toLowerCase()];if(af.length)w.push("tem vaga ou critério afirmativo para o seu perfil");
+L.push({d:d,dl:dl,w:w,a:af.length})});
+L.sort(function(a,b){return b.a-a.a||((a.dl===null?9e3:a.dl)-(b.dl===null?9e3:b.dl))});return L}
+function bloco(o,i){if(i>=o.length){fim();return}var x=o[i];
+if(!x[1].length){if(x[2])say(x[2],function(){bloco(o,i+1)});else bloco(o,i+1);return}
+say(x[0],function(){say(x[1].slice(0,4).map(card).join(""),function(){bloco(o,i+1)},1)})}
+function fim(){var t=TM[P.tema];if(t&&!P.dicasOk){P.dicasOk=1;say(plDicas(t),fim,1);return}P.dicasOk=0;say("Quer mudar de área ou de nível? Use os botões ou escreva sua dúvida.",function(){chips([["tema","Mudar de área"],["nv","Mudar meu nível"]],0,function(v){v==="tema"?q2():q3()})})}
+function plano(re){P.done=true;var t=TM[P.tema];
+if(!t){say("Para esse tema ainda não tenho um caminho pronto.",function(){if(window.CHAT_URL)ia("Quero trabalhar com "+P.temaTxt+". Meu nível: "+NV[P.nv]+". O que preciso aprender e como melhorar meu perfil?");else fb(P.temaTxt)});return}
+say((re?"Atualizei para o seu perfil. ":"")+"Certo: <b>"+t.nome+"</b>, "+NV[P.nv]+". Veja o que aprender, cursos e oportunidades da área e, no final, dicas para melhorar seu perfil.",function(){
+say(pl(t),function(){var L=temaLista(t),A=L.filter(isCurso),B=L.filter(function(x){return!isCurso(x)}),nm=t.nome.toLowerCase(),
+o=P.nv==="zero"?[["Cursos e conteúdos para começar:",A,"Ainda não tenho cursos de "+nm+" na base. Veja os gratuitos na área de cursos."],["Oportunidades para quando estiver pronto:",B,""]]:[["Oportunidades para buscar agora:",B,"Ainda não tenho vagas de "+nm+" na base. Pesquise por: "+t.cargos.join(", ")+"."],["Cursos para aprofundar:",A,""]];
+bloco(o,0)},1)})}
 function norm(s){return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
 function local(q){var n=norm(q),L=[];
 if(/venc|prazo|urgen|semana|logo/.test(n)){D.forEach(function(d){var dl=d.fim?days(d.fim):null;if(dl!==null&&dl>=0&&dl<=14)L.push({d:d,dl:dl})});L.sort(function(a,b){return a.dl-b.dl});return L.length?{t:"Estas têm prazo nos próximos 14 dias:",L:L}:{t:"Nada com prazo nos próximos 14 dias na base."}}
-var toks=n.split(/\W+/).filter(function(w){return w.length>3&&["quero","sobre","para","algo","tenho","preciso"].indexOf(w)<0});
-if(/gratuit|gratis|sem custo/.test(n))toks=["gratuit"];
-D.forEach(function(d){var tx=norm(d.t+" "+d.x+" "+d.loc),dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;if(toks.some(function(w){return tx.indexOf(w)>=0}))L.push({d:d,dl:dl})});
-return L.length?{t:"Achei "+L.length+" na base. As primeiras:",L:L.slice(0,5)}:{t:"Não encontrei isso na base. Tente outras palavras, como bolsa, estágio, curso, Rio ou o nome do programa."}}
-function ask(q){me(q);
+var A=topo(q,99);
+return A.length?{t:"Achei "+A.length+" na base. As primeiras:",L:A.slice(0,5)}:{t:"Não encontrei isso na base. Tente outras palavras, como bolsa, estágio, curso, Rio ou o nome do programa."}}
+var SIN={estagio:["estagi"],bolsa:["bolsa","intercambio","auxilio"],tecnico:["tecnic"],aprendiz:["aprendiz"],mestrado:["mestrado","pos-grad","pos grad"],doutorado:["doutorado"],gratis:["gratuit","gratis","sem custo"],empreend:["empreend","mei","negocio","sebrae"],emprego:["emprego","vaga","trainee","contrat"],faculdade:["graduacao","vestibular","sisu","prouni","enem","fies","faculdade"],distancia:["distancia","online","ead"],cota:["cota","afirmativ","reservad","pcd","indigena","quilombola"],idioma:["ingles","idioma","lingua"],curso:["curso","capacitac","qualificac"]};
+var STOP=["quero","sobre","para","algo","tenho","preciso","uma","umas","uns","com","que","tem","qual","quais","como","onde","quando","pra","por","mais","muito","minha","meu","dos","das","nos","nas","essa","esse","isso","voce","tem","tenho","sao","ser","ter","fazer","tipo","existe","existem","alguma","algum"];
+function expande(n){var out=n.split(/[^a-z0-9]+/).filter(function(w){return w.length>2});
+Object.keys(SIN).forEach(function(k){if(n.indexOf(k)>=0||SIN[k].some(function(s){return n.indexOf(s)>=0}))out=out.concat(SIN[k])});
+return out.filter(function(v,i,a){return a.indexOf(v)===i&&STOP.indexOf(v)<0})}
+function topo(q,k,pad){var n=norm(q),T=expande(n),L=[],urg=/prazo|urgen|vence|logo|semana|acaba|encerra/.test(n);
+D.forEach(function(d){var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;
+var ti=norm(d.t),tx=norm(d.x+" "+d.loc+" "+(K[d.k]||"")),s=0;
+T.forEach(function(w){if(ti.indexOf(w)>=0)s+=3;else if(tx.indexOf(w)>=0)s+=1});
+if(urg&&dl!==null&&dl<=14)s+=3;
+var tm=P.tema&&TM[P.tema];if(tm&&temaOk(d,tm))s+=2;
+if(!s)return;
+if(P.niv&&d.n.indexOf(P.niv)>=0)s+=1;
+if(P.obj&&P.obj.indexOf(d.k)>=0)s+=1;
+if(P.af&&(d.af||[]).some(function(a){return P.af.indexOf(a)>=0}))s+=1;
+L.push({d:d,dl:dl,s:s})});
+L.sort(function(a,b){return b.s-a.s||((a.dl===null?9e3:a.dl)-(b.dl===null?9e3:b.dl))});
+if(pad&&L.length<6&&P.niv&&P.obj&&P.obj.length){rank(P).M.forEach(function(r){if(L.length<k&&!L.some(function(x){return x.d===r.d}))L.push({d:r.d,dl:r.dl,s:0})})}
+return L.slice(0,k)}
+var H=[];
+function ia(q){var b=msg("a",'<span class="dots"><i></i><i></i><i></i></span>'),T=topo(q,12,1);
+var itens=T.map(function(r,i){return{i:i,titulo:r.d.t,tipo:K[r.d.k],prazo:r.d.fim||"sem data",local:r.d.loc,info:r.d.x.slice(0,380),link:r.d.u,fonte:r.d.s,afirmativa:(r.d.af||[]).map(function(a){return AF[a]})}});
+var ctrl=new AbortController(),tm=setTimeout(function(){ctrl.abort()},20000);
+fetch(window.CHAT_URL,{method:"POST",headers:{"Content-Type":"application/json"},signal:ctrl.signal,body:JSON.stringify({pergunta:q.slice(0,500),perfil:{etapa:P.niv||"",busca:(P.obj||[]).map(function(k){return K[k]}),afirmativas:(P.af||[]).map(function(a){return AF[a]}),tema:P.tema?(TM[P.tema]?TM[P.tema].nome:(P.temaTxt||"")):"",nivel:P.nv?NV[P.nv]:""},historico:H.slice(-6),itens:itens,hoje:new Date().toISOString().slice(0,10)})})
+.then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){clearTimeout(tm);var t=String(j.texto||"").slice(0,1500);if(!t)throw 0;
+b.innerHTML=esc(t).replace(/\n/g,"<br>");H.push({role:"user",content:q},{role:"assistant",content:t});H=H.slice(-8);
+var ids=(j.ids||[]).filter(function(i){return T[i]}).slice(0,4);
+if(ids.length)say(ids.map(function(i){return card({d:T[i].d,dl:T[i].dl})}).join(""),null,1);sc()}).catch(function(){clearTimeout(tm);fb(q,b)})}
+function afTexto(q){var n=norm(q),f=[];if(/escola publica|rede publica/.test(n))f.push("publica");if(/\b(preto|preta|pardo|parda|negro|negra|indigena|quilombola)\b/.test(n))f.push("negra");if(/renda baixa|baixa renda|cadunico|cadastro unico|familia de baixa/.test(n))f.push("baixa");if(/defici|\bpcd\b/.test(n))f.push("pcd");if(/\bmulher\b|nao binari/.test(n))f.push("mulher");return f}
+function ask(q){me(q);if(P.esperaTema){P.esperaTema=false;var tt=acharTema(q);if(tt){P.tema=tt.id}else{P.tema="outro";P.temaTxt=q.slice(0,80)}q3();return}var nq=norm(q);if(P.done&&/trabalhar|carreira|aprender|estudar|area de/.test(nq)){var t2=acharTema(q);if(t2&&t2.id!==P.tema){P.tema=t2.id;q3();return}}var fa=afTexto(q).filter(function(a){return P.af.indexOf(a)<0});
+if(fa.length&&P.done&&(P.obj.length||P.tema||P.geral)){P.amplo=false;fa.forEach(function(a){P.af.push(a)});drawAf();results(true);return}
+if(window.CHAT_URL){ia(q);return}
 if(typeof claude!=="undefined"){var b=msg("a",'<span class="dots"><i></i><i></i><i></i></span>');
 claude.use("sample").then(function(sm){if(!sm)return fb(q,b);
 var base=D.map(function(d){return{titulo:d.t,tipo:d.k,prazo:d.fim||"sem data",local:d.loc,info:d.x,link:d.u}});
@@ -212,24 +290,29 @@ T.forEach(function(x){if(x.e.st==="Concluído"||!x.d.fim)return;var dl=days(x.d.
 if(dl<0)al+='<p class="alert">Prazo passou: '+esc(x.d.t)+'. Procure a próxima edição.</p>';
 else if(dl<=3)al+='<p class="alert"><b>'+(dl===0?"Vence hoje":"Vence em "+dl+" dia"+(dl>1?"s":""))+':</b> '+esc(x.d.t)+'. Você fez '+n+' de 5 passos.</p>'});
 var pct=T.length?Math.round(steps/(T.length*5)*100):0;
-$("jb").textContent="Minha jornada ("+T.length+")";
+$("jb").innerHTML='<span class="w">Minha jornada</span><span class="n">Jornada</span> <span class="cnt">'+T.length+"</span>";
 var C={"Acompanhar":[],"A fazer":[],"Fazendo":[],"Concluído":[]};T.forEach(function(x){if(C[x.e.st])C[x.e.st].push(x)});
 $("kan").innerHTML='<div class="met"><div><b>'+T.length+'</b>acompanhando</div><div><b>'+pct+'%</b>dos passos feitos</div><div><b>'+done+'</b>concluídas</div></div>'+(al||'')+'<div class="kan2">'+Object.keys(C).map(function(k){return'<div class="col"><h3>'+k+'</h3>'+(C[k].length?C[k].map(function(x){return'<p><a href="'+x.d.u+'" target="_blank" rel="noopener">'+esc(x.d.t)+'</a> <small>'+nck(x.e)+'/5</small></p>'}).join(""):'<p>Nada aqui ainda.</p>')+'</div>'}).join("")+'</div>'}
+function tg(d){var o=d.classList.toggle("open");d.setAttribute("aria-expanded",o)}
+feed.addEventListener("click",function(e){var d=e.target.closest(".desc");if(d)tg(d)});
+feed.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){var d=e.target.closest&&e.target.closest(".desc");if(d){e.preventDefault();tg(d)}}});
 feed.addEventListener("change",function(ev){var t=ev.target,i=t.getAttribute("data-i");if(i===null)return;var d=D[i],e=je(d);
 if(t.className==="st"){e.st=t.value}
 else if(t.classList.contains("cb")){e.ck[+t.getAttribute("data-j")]=t.checked?1:0;var n=nck(e);if(n===5)e.st="Concluído";else if(n>0&&(e.st==="Acompanhar"||e.st==="A fazer"||e.st==="Concluído"))e.st="Fazendo";
 var c=t.closest(".card");c.querySelector(".st").value=e.st;c.querySelector(".pg").textContent=n+"/5";c.querySelector(".bar i").style.width=n*20+"%"}
 sv();board()});
-$("jb").onclick=function(){$("kb").hidden=!$("kb").hidden};
+$("jb").onclick=function(){$("kb").hidden=!$("kb").hidden};$("kc").onclick=function(){$("kb").hidden=true};
 [["Vence esta semana?","O que vence esta semana?"],["Só as gratuitas","Mostre as gratuitas"],["Recomeçar",""]].forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=o[0];b.onclick=function(){if(!o[1]){feed.innerHTML="";board();start()}else ask(o[1])};$("sug").appendChild(b)});
+(function(){var b=document.createElement("button");b.type="button";b.id="afb";b.className="chip";b.textContent="Área de interesse";b.onclick=function(){q2()};$("sug").insertBefore(b,$("sug").firstChild)})();
 $("f").onsubmit=function(e){e.preventDefault();var q=$("q").value.trim();if(!q)return;$("q").value="";$("q").style.height="auto";ask(q)};
 $("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("f").requestSubmit()}});
 $("q").addEventListener("input",function(){this.style.height="auto";this.style.height=Math.min(this.scrollHeight,120)+"px"});
-board();start();
+function drawAf(){}
+board();drawAf();start();
 fetch("oportunidades.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():[]}).then(function(L){
 var seen={},dt=VERIF;D.forEach(function(d){seen[d.u+"|"+d.t]=1});
 L.forEach(function(d){if(d&&d.t&&d.u&&d.n&&!seen[d.u+"|"+d.t]){D.push(d);seen[d.u+"|"+d.t]=1;if(d.coletado_em&&d.coletado_em>dt)dt=d.coletado_em}});
-$("stamp").textContent="Base atualizada em "+dt.split("-").reverse().join("/")+" · "+D.length+" oportunidades";board()}).catch(function(){});
+$("stamp").textContent=D.length+" oportunidades · atualizadas em "+dt.slice(8,10)+"/"+dt.slice(5,7);board()}).catch(function(){});
 </script>
 </body>
 </html>
