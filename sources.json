@@ -359,5 +359,61 @@
     "url": "https://blog.pensarcursos.com.br/",
     "dica": "Notícias de cursos técnicos gratuitos e bolsas. Use k=tecnico ou bolsa, só com inscrição aberta.",
     "max": 30
+  },
+  {
+    "nome": "UERJ, vestibular",
+    "url": "https://www.vestibular.uerj.br/",
+    "dica": "Vestibular da UERJ. Use k=acesso, n=[\"em\"] e af conforme as cotas citadas (publica, negra, baixa, pcd).",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "UFF, Coseac",
+    "url": "https://www.coseac.uff.br/",
+    "dica": "Processos seletivos da UFF. Use k=acesso, n=[\"em\"]. Inclua cotas em af.",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "UFRRJ, ingresso",
+    "url": "https://portal.ufrrj.br/",
+    "dica": "Ingresso na UFRRJ (graduação e pós). Use k=acesso para graduação e k=pos para pós.",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "IFRJ, processos seletivos",
+    "url": "https://portal.ifrj.edu.br/",
+    "dica": "Processos seletivos do IFRJ, cursos técnicos e graduação. Use k=tecnico para técnicos e k=acesso para graduação. Inclua cotas em af.",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "CEFET-RJ, ingresso",
+    "url": "https://www.cefet-rj.br/",
+    "dica": "Ingresso no CEFET/RJ: cursos técnicos (k=tecnico) e graduação (k=acesso). Inclua cotas em af.",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "Colégio Pedro II, ingresso",
+    "url": "https://www.cp2.g12.br/",
+    "dica": "Ingresso no Colégio Pedro II. Use k=acesso, n=[\"em\"].",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "Fies, financiamento estudantil",
+    "url": "https://fiesportal.mec.gov.br/",
+    "dica": "Financiamento estudantil. Use k=acesso, n=[\"em\"] e af=[\"baixa\"] quando for por renda.",
+    "max": 40,
+    "semanal": true
+  },
+  {
+    "nome": "Encceja, Inep",
+    "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/encceja",
+    "dica": "Certificação de ensino fundamental e médio. Use k=acesso, n=[\"em\"].",
+    "max": 40,
+    "semanal": true
   }
 ]
