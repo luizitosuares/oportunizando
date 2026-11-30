@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -173,7 +172,7 @@ var TEMAS=[{"id": "financas", "nome": "Finanças", "re": "financ|contabil|invest
 var NV={zero:"começando do zero",medio:"com o básico",avancado:"com base sólida"};
 function start(){P={obj:[],af:P.af||[],amplo:P.amplo};say("Oi! Eu sou o <b>Oportunizando</b>. Escolha uma área e eu monto um caminho para você: o que aprender, cursos gratuitos, estágios e dicas para melhorar seu perfil. Primeiro, em que etapa você está?",function(){chips([["em","Ensino médio"],["grad","Cursando graduação"],["pos","Já me formei"]],0,function(v){P.niv=v;q2()})})}
 function q2(){P.tema=null;P.geral=false;say("Com o que você quer trabalhar ou aprender?",function(){chips(TEMAS.map(function(t){return[t.id,t.nome]}).concat([["outro","Outro tema"],["geral","Ainda não sei: mostrar tudo"]]),0,function(v){if(v==="geral"){geral();return}if(v==="outro"){P.esperaTema=true;say("Escreva o tema que você quer. Por exemplo: moda, esportes, música, segurança.");return}P.tema=v;q3()})})}
-function geral(){P.tema=null;P.done=true;P.geral=true;var L=[];D.forEach(function(d){if(d.n.indexOf(P.niv)<0)return;var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;var af=(d.af||[]).filter(function(a){return P.af.indexOf(a)>=0});L.push({d:d,dl:dl,a:af.length,w:af.length?["tem vaga ou critério afirmativo para o seu perfil"]:["serve para a sua etapa"]})});
+function geral(){P.tema=null;P.done=true;P.geral=true;savP();var L=[];D.forEach(function(d){if(d.n.indexOf(P.niv)<0)return;var dl=d.fim?days(d.fim):null;if(dl!==null&&dl<0)return;var af=(d.af||[]).filter(function(a){return P.af.indexOf(a)>=0});L.push({d:d,dl:dl,a:af.length,w:af.length?["tem vaga ou critério afirmativo para o seu perfil"]:["serve para a sua etapa"]})});
 L.sort(function(a,b){return b.a-a.a||((a.dl===null?9e3:a.dl)-(b.dl===null?9e3:b.dl))});
 say("Sem problema, você não precisa escolher uma área agora. Estas são as oportunidades abertas para a sua etapa, das mais próximas do prazo:",function(){
 if(!L.length){say("Ainda não tenho oportunidades para essa etapa na base.",geralFim);return}
@@ -219,7 +218,7 @@ function bloco(o,i){if(i>=o.length){fim();return}var x=o[i];
 if(!x[1].length){if(x[2])say(x[2],function(){bloco(o,i+1)});else bloco(o,i+1);return}
 say(x[0],function(){say(x[1].slice(0,4).map(card).join(""),function(){bloco(o,i+1)},1)})}
 function fim(){var t=TM[P.tema];if(t&&!P.dicasOk){P.dicasOk=1;say(plDicas(t),fim,1);return}P.dicasOk=0;say("Quer mudar de área ou de nível? Use os botões ou escreva sua dúvida.",function(){chips([["tema","Mudar de área"],["nv","Mudar meu nível"]],0,function(v){v==="tema"?q2():q3()})})}
-function plano(re){P.done=true;var t=TM[P.tema];
+function plano(re){P.done=true;savP();var t=TM[P.tema];
 if(!t){say("Para esse tema ainda não tenho um caminho pronto.",function(){if(window.CHAT_URL)ia("Quero trabalhar com "+P.temaTxt+". Meu nível: "+NV[P.nv]+". O que preciso aprender e como melhorar meu perfil?");else fb(P.temaTxt)});return}
 say((re?"Atualizei para o seu perfil. ":"")+"Certo: <b>"+t.nome+"</b>, "+NV[P.nv]+". Veja o que aprender, cursos e oportunidades da área e, no final, dicas para melhorar seu perfil.",function(){
 say(pl(t),function(){var L=temaLista(t),A=L.filter(isCurso),B=L.filter(function(x){return!isCurso(x)}),nm=t.nome.toLowerCase(),
@@ -308,11 +307,28 @@ $("f").onsubmit=function(e){e.preventDefault();var q=$("q").value.trim();if(!q)r
 $("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();$("f").requestSubmit()}});
 $("q").addEventListener("input",function(){this.style.height="auto";this.style.height=Math.min(this.scrollHeight,120)+"px"});
 function drawAf(){}
-board();drawAf();start();
+function savP(){try{localStorage.setItem("opz_p",JSON.stringify({niv:P.niv,tema:P.tema,nv:P.nv,af:P.af||[],temaTxt:P.temaTxt||"",geral:!!P.geral,ts:new Date().toISOString().slice(0,10)}))}catch(e){}}
+function loadP(){try{var p=JSON.parse(localStorage.getItem("opz_p")||"null");return p&&p.niv&&(p.tema||p.geral)?p:null}catch(e){return null}}
+var _pr=loadP(),_booted=false;
+function boot(){if(_booted)return;_booted=true;if(!_pr)return;var pr=_pr,t=TM[pr.tema],hoje=new Date().toISOString().slice(0,10);
+P={obj:[],af:pr.af||[],amplo:false,niv:pr.niv,tema:pr.tema,nv:pr.nv,temaTxt:pr.temaTxt,geral:pr.geral};
+var nome=pr.geral?"sem área definida":(t?t.nome:esc(pr.temaTxt||"seu tema")),etapa={em:"ensino médio",grad:"graduação",pos:"já formado(a)"}[pr.niv]||"";
+var urg=[],nov=[];
+D.forEach(function(d){var e=jg(d),dl=d.fim?days(d.fim):null;if(e&&e.st!=="Concluído"&&dl!==null&&dl>=0&&dl<=7)urg.push({d:d,dl:dl,w:["está na sua jornada ("+nck(e)+" de 5 passos feitos)"]});
+if(!e&&d.coletado_em&&d.coletado_em>pr.ts&&d.n.indexOf(pr.niv)>=0&&(dl===null||dl>=0)&&(pr.geral||(t&&temaOk(d,t))))nov.push({d:d,dl:dl,w:["entrou na base depois da sua última visita"]})});
+urg.sort(function(a,b){return a.dl-b.dl});
+say("Que bom ver você de novo! Da última vez você estava em <b>"+nome+"</b>"+(etapa?" ("+etapa+")":"")+". Isso fica salvo só neste aparelho.",function(){
+var fim=function(){say("O que você quer fazer agora?",function(){chips([["seguir","Ver meu plano de novo"],["nivel","Mudar meu nível"],["tema","Mudar de área"],["limpar","Esquecer meu perfil"]],0,function(v){
+if(v==="seguir"){pr.geral?geral():plano()}else if(v==="nivel"){pr.geral?q2():q3()}else if(v==="tema"){q2()}else{try{localStorage.removeItem("opz_p")}catch(e){}_pr=null;feed.innerHTML="";start()}})})};
+var nv=function(){if(!nov.length){fim();return}say("Novidades desde a sua última visita:",function(){say(nov.slice(0,3).map(card).join(""),fim,1)})};
+if(urg.length)say("Atenção aos prazos da sua jornada nesta semana:",function(){say(urg.slice(0,3).map(card).join(""),nv,1)});else nv();
+try{var q=JSON.parse(localStorage.getItem("opz_p"));q.ts=hoje;localStorage.setItem("opz_p",JSON.stringify(q))}catch(e){}})}
+setTimeout(boot,4000);
+board();drawAf();if(!_pr)start();
 fetch("oportunidades.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():[]}).then(function(L){
 var seen={},dt=VERIF;D.forEach(function(d){seen[d.u+"|"+d.t]=1});
 L.forEach(function(d){if(d&&d.t&&d.u&&d.n&&!seen[d.u+"|"+d.t]){D.push(d);seen[d.u+"|"+d.t]=1;if(d.coletado_em&&d.coletado_em>dt)dt=d.coletado_em}});
-$("stamp").textContent=D.length+" oportunidades · atualizadas em "+dt.slice(8,10)+"/"+dt.slice(5,7);board()}).catch(function(){});
+$("stamp").textContent=D.length+" oportunidades · atualizadas em "+dt.slice(8,10)+"/"+dt.slice(5,7);board()}).catch(function(){}).then(boot);
 </script>
 </body>
 </html>
