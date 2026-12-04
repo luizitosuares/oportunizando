@@ -1,228 +1,34 @@
 [
  {
-  "t": "Bolsas Erasmus para mestrado em documentário em três países",
+  "t": "Bolsas integrais de pós-graduação na Bélgica, na KU Leuven",
   "k": "bolsa",
   "n": [
    "pos"
   ],
-  "fim": "2027-01-04",
-  "loc": "Portugal, Hungria e Bélgica",
+  "fim": "2027-02-15",
+  "loc": "Bélgica",
   "ing": null,
-  "x": "Mestrado em documentário (DocNomads) com bolsas integrais do Erasmus Mundus.",
-  "u": "https://www.estudarfora.org.br/mestrado-em-documentario-em-portugal-erasmus-mundus/",
+  "x": "Bolsas integrais para pós-graduação na Universidade Católica de Leuven (KU Leuven), com inscrições abertas até 15/02.",
+  "u": "https://www.estudarfora.org.br/bolsas-integrais-de-pos-graduacao-na-belgica-ku-leuven/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsa para graduação na Universidade do Oregon, nos EUA",
-  "k": "bolsa",
-  "n": [
-   "grad"
-  ],
-  "fim": "2027-01-31",
-  "loc": "Universidade do Oregon, EUA",
-  "ing": null,
-  "x": "Estudantes internacionais que participarem do programa cultural da instituição podem ser isentos do pagamento da anuidade.",
-  "u": "https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsas integrais para mestrado na Holanda na Delft University of Technology",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2026-12-01",
-  "loc": "Delft, Holanda",
-  "ing": null,
-  "x": "Bolsas integrais Justus & Louise van Effen Excellence Scholarships para mestrado na TU Delft.",
-  "u": "https://www.estudarfora.org.br/delft-university-of-technology-bolsas-integrais/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsas do governo francês para pós-graduação na França (Eiffel)",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2027-01-08",
-  "loc": "França",
-  "ing": null,
-  "x": "Bolsas Eiffel, apoiadas pelo governo francês, para alunos de mestrado e doutorado.",
-  "u": "https://www.estudarfora.org.br/bolsas-eiffel/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsas Emile Boutmy para graduação e mestrado no Sciences Po",
+  "t": "Ministério da Educação da Holanda oferece bolsas parciais para graduação e mestrado",
   "k": "bolsa",
   "n": [
    "grad",
    "pos"
   ],
   "fim": null,
-  "loc": "Sciences Po, França",
+  "loc": "Holanda",
   "ing": null,
-  "x": "Auxílio financeiro que pode chegar a mais de 30 mil euros para alunos aceitos em graduação ou mestrado no Sciences Po.",
-  "u": "https://www.estudarfora.org.br/emile-boutmy-bolsas-para-o-sciences-po/",
-  "s": "Estudar Fora",
-  "af": [
-   "mulher"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsas de graduação para mulheres e pessoas não binárias em ciência e tecnologia (Science Ambassador)",
-  "k": "bolsa",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-14",
-  "loc": "EUA",
-  "ing": null,
-  "x": "Programa Science Ambassador com bolsas de graduação nos EUA para mulheres e pessoas não binárias em áreas de exatas.",
-  "u": "https://www.estudarfora.org.br/science-ambassador-mulheres-stem/",
-  "s": "Estudar Fora",
-  "af": [
-   "mulher"
-  ],
-  "temas": [
-   "tecnologia",
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Inscrições abertas para bolsas integrais de mestrado na Universidade de Oxford (Oxford-Weidenfeld and Hoffmann Scholarship)",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Universidade de Oxford, Reino Unido",
-  "ing": null,
-  "x": "Bolsas integrais anuais de mestrado em Oxford para estudantes de países em desenvolvimento e economias emergentes.",
-  "u": "https://www.estudarfora.org.br/inscricoes-abertas-para-bolsas-integrais-de-mestrado-na-universidade-de-oxford/",
+  "x": "Bolsas parciais de auxílio para pesquisa e ciências aplicadas, cobrindo gastos do primeiro ano em universidades holandesas.",
+  "u": "https://www.estudarfora.org.br/estudar-na-holanda-holland-scholarship/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsa para graduação nos Estados Unidos, em Washington D.C.",
-  "k": "bolsa",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-15",
-  "loc": "Washington D.C., EUA",
-  "ing": null,
-  "x": "Benefício da American University para estudantes internacionais, incluindo custos de anuidade e moradia.",
-  "u": "https://www.estudarfora.org.br/bolsa-para-graduacao-nos-estados-unidos-em-washington-d-c/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Curso em Yale com bolsas integrais para alunos do Ensino Médio (Yale Young Global Scholars)",
-  "k": "bolsa",
-  "n": [
-   "em"
-  ],
-  "fim": "2027-01-12",
-  "loc": "Yale, EUA",
-  "ing": null,
-  "x": "Bolsa que cobre 100% do valor do curso de verão em Yale para candidatos do Ensino Médio.",
-  "u": "https://www.estudarfora.org.br/curso-verao-yale/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "400 bolsas para PhD nas melhores universidades de Hong Kong",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2026-12-01",
-  "loc": "Hong Kong",
-  "ing": null,
-  "x": "Governo de Hong Kong oferece benefícios de até 230 mil dólares anuais para doutorado e pesquisa no país.",
-  "u": "https://www.estudarfora.org.br/bolsa-para-phd-em-hong-kong/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Science Ambassador: bolsas de graduação para mulheres em ciência e tecnologia",
-  "k": "bolsa",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-14",
-  "loc": "Estados Unidos",
-  "ing": null,
-  "x": "Programa que oferece bolsas de estudo nos EUA para mulheres que queiram fazer graduação na área de exatas.",
-  "u": "https://www.estudarfora.org.br/science-ambassador-mulheres-stem/",
-  "s": "Estudar Fora",
-  "af": [
-   "mulher"
-  ],
-  "temas": [
-   "tecnologia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsa para graduação nos Estados Unidos, em Washington D.C. (American University)",
-  "k": "bolsa",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-15",
-  "loc": "Washington D.C., Estados Unidos",
-  "ing": null,
-  "x": "Benefício da American University para estudantes internacionais que inclui todos os custos de anuidade e moradia.",
-  "u": "https://www.estudarfora.org.br/bolsa-para-graduacao-nos-estados-unidos-em-washington-d-c/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Prep Program: preparatório gratuito para graduação no exterior",
-  "k": "curso",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-16",
-  "loc": null,
-  "ing": null,
-  "x": "Preparatório gratuito da Fundação Estudar para candidatura a graduação em universidades do exterior.",
-  "u": "https://www.estudarfora.org.br/prep-estudar-fora/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Prep Graduação Online",
-  "k": "curso",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": null,
-  "ing": null,
-  "x": "Curso gratuito para ajudar o estudante a planejar e viabilizar a graduação no exterior.",
-  "u": "https://www.estudarfora.org.br/curso-prep-graduacao-online/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Bolsas Erasmus para mestrado em documentário em três países (DocNomads)",
@@ -233,29 +39,29 @@
   "fim": "2027-01-04",
   "loc": "Portugal, Hungria e Bélgica",
   "ing": null,
-  "x": "Mestrado em documentário com bolsas integrais do Erasmus Mundus, cursado em três países.",
+  "x": "Mestrado em documentário com bolsas integrais do Erasmus Mundus, com inscrições até 04/01.",
   "u": "https://www.estudarfora.org.br/mestrado-em-documentario-em-portugal-erasmus-mundus/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsas integrais para mestrado na TU Delft (Justus & Louise van Effen Excellence Scholarships)",
+  "t": "Bolsa para graduação na Universidade do Oregon, nos EUA",
   "k": "bolsa",
   "n": [
-   "pos"
+   "grad"
   ],
-  "fim": "2026-12-01",
-  "loc": "Holanda",
+  "fim": "2027-01-31",
+  "loc": "Estados Unidos (Universidade do Oregon)",
   "ing": null,
-  "x": "Bolsas integrais para estudantes internacionais em programas de mestrado da Delft University of Technology.",
-  "u": "https://www.estudarfora.org.br/delft-university-of-technology-bolsas-integrais/",
+  "x": "Isenção do pagamento da anuidade para estudantes internacionais que participarem do programa cultural da instituição, com inscrições até 31/01.",
+  "u": "https://www.estudarfora.org.br/bolsa-graduacao-university-of-oregon/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsas Eiffel do governo francês",
+  "t": "Bolsas do governo francês para pós-graduação na França (Eiffel)",
   "k": "bolsa",
   "n": [
    "pos"
@@ -263,14 +69,14 @@
   "fim": "2027-01-08",
   "loc": "França",
   "ing": null,
-  "x": "Bolsas apoiadas pelo governo francês para alunos de mestrado e doutorado que desejam estudar na França.",
+  "x": "Bolsas apoiadas pelo governo francês para alunos de mestrado e doutorado, com inscrições até 8 de janeiro.",
   "u": "https://www.estudarfora.org.br/bolsas-eiffel/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsas Emile Boutmy para o Sciences Po",
+  "t": "Bolsas Emile Boutmy para graduação e mestrado no Sciences Po",
   "k": "bolsa",
   "n": [
    "grad",
@@ -279,134 +85,204 @@
   "fim": null,
   "loc": "França (Sciences Po)",
   "ing": null,
-  "x": "Auxílio financeiro para alunos aceitos em cursos de graduação ou mestrado no Sciences Po, podendo chegar a mais de 30 mil euros.",
+  "x": "Auxílio financeiro que pode chegar a mais de 30 mil euros para alunos aceitos em cursos de graduação ou mestrado no Sciences Po.",
   "u": "https://www.estudarfora.org.br/emile-boutmy-bolsas-para-o-sciences-po/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Oxford-Weidenfeld and Hoffmann Scholarship and Leadership",
+  "t": "Bolsas de graduação para mulheres e pessoas não binárias em ciência e tecnologia (Science Ambassador)",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": "2026-12-14",
+  "loc": "Estados Unidos",
+  "ing": null,
+  "x": "Programa Science Ambassador com bolsas de graduação na área de exatas para mulheres e pessoas não binárias, com inscrições até 14/12.",
+  "u": "https://www.estudarfora.org.br/science-ambassador-mulheres-stem/",
+  "s": "Estudar Fora",
+  "af": [
+   "mulher"
+  ],
+  "temas": [
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Inscrições abertas para bolsas integrais de mestrado na Universidade de Oxford (Oxford-Weidenfeld and Hoffmann)",
   "k": "bolsa",
   "n": [
    "pos"
   ],
   "fim": null,
-  "loc": "Universidade de Oxford",
+  "loc": "Reino Unido (Universidade de Oxford)",
   "ing": null,
-  "x": "Bolsas integrais de mestrado na Universidade de Oxford para estudantes de países em desenvolvimento e economias emergentes, voltadas à liderança.",
+  "x": "Bolsas integrais anuais de mestrado em Oxford para estudantes de países em desenvolvimento e economias emergentes, voltadas a lideranças.",
   "u": "https://www.estudarfora.org.br/inscricoes-abertas-para-bolsas-integrais-de-mestrado-na-universidade-de-oxford/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "400 bolsas para PhD em Hong Kong",
+  "t": "Bolsa para graduação nos Estados Unidos, em Washington D.C. (American University)",
   "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": "2026-12-15",
+  "loc": "Washington D.C., Estados Unidos",
+  "ing": null,
+  "x": "Benefício da American University para estudantes internacionais que inclui todos os custos de anuidade e moradia, com inscrições até 15/12.",
+  "u": "https://www.estudarfora.org.br/bolsa-para-graduacao-nos-estados-unidos-em-washington-d-c/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Bolsas parciais do Ministério da Educação da Holanda para graduação e mestrado",
+  "k": "bolsa",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Holanda",
+  "ing": null,
+  "x": "Auxílio para pesquisa e ciências aplicadas que cobre gastos do primeiro ano de estudos em diversas universidades holandesas.",
+  "u": "https://www.estudarfora.org.br/estudar-na-holanda-holland-scholarship/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Science Ambassador: bolsas de graduação para mulheres em ciência e tecnologia",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": "2026-12-14",
+  "loc": "Estados Unidos",
+  "ing": null,
+  "x": "Programa que oferece bolsas de estudo nos EUA para mulheres que queiram cursar graduação na área de exatas.",
+  "u": "https://www.estudarfora.org.br/science-ambassador-mulheres-stem/",
+  "s": "Estudar Fora",
+  "temas": [
+   "tecnologia",
+   "engenharia"
+  ],
+  "af": [
+   "mulher"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Bolsa para graduação na American University, em Washington D.C.",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": "2026-12-15",
+  "loc": "Washington D.C., Estados Unidos",
+  "ing": null,
+  "x": "Benefício para estudantes internacionais que inclui todos os custos de anuidade e moradia.",
+  "u": "https://www.estudarfora.org.br/bolsa-para-graduacao-nos-estados-unidos-em-washington-d-c/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Prep Program: preparatório gratuito para fazer graduação no exterior",
+  "k": "curso",
+  "n": [
+   "grad"
+  ],
+  "fim": "2026-12-16",
+  "loc": null,
+  "ing": null,
+  "x": "Preparatório gratuito do Estudar Fora que já aprovou mais de 950 jovens em universidades como Harvard, Stanford e MIT.",
+  "u": "https://www.estudarfora.org.br/prep-estudar-fora/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Ministério da Educação da Holanda: bolsas parciais para graduação e mestrado",
+  "k": "pos",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Holanda",
+  "ing": null,
+  "x": "Bolsas parciais para cobrir gastos do primeiro ano de estudos em universidades holandesas, para graduação e mestrado, voltadas a pesquisa e ciências aplicadas.",
+  "u": "https://www.estudarfora.org.br/estudar-na-holanda-holland-scholarship/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "DocNomads: bolsas Erasmus Mundus para mestrado em documentário",
+  "k": "pos",
   "n": [
    "pos"
   ],
-  "fim": "2026-12-01",
-  "loc": "Hong Kong",
+  "fim": "2027-01-04",
+  "loc": "Portugal, Hungria e Bélgica",
   "ing": null,
-  "x": "Benefícios de até 230 mil dólares anuais para doutorado (PhD) e pesquisa nas melhores universidades de Hong Kong.",
-  "u": "https://www.estudarfora.org.br/bolsa-para-phd-em-hong-kong/",
+  "x": "Mestrado em documentário ministrado em Portugal, Hungria e Bélgica, com bolsas integrais do Erasmus Mundus. Inscrições até 04/01.",
+  "u": "https://www.estudarfora.org.br/mestrado-em-documentario-em-portugal-erasmus-mundus/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Swiss Government Excellence Scholarships",
-  "k": "bolsa",
+  "t": "Bolsas Eiffel do governo francês para mestrado e doutorado na França",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": "2027-01-08",
+  "loc": "França",
+  "ing": null,
+  "x": "Bolsas apoiadas pelo governo francês para alunos de mestrado e doutorado que desejam estudar na França. Inscrições até 8 de janeiro.",
+  "u": "https://www.estudarfora.org.br/bolsas-eiffel/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Oxford-Weidenfeld-Hoffmann Scholarship and Leadership: bolsas integrais de mestrado na Universidade de Oxford",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Universidade de Oxford (Reino Unido)",
+  "ing": null,
+  "x": "Bolsas integrais anuais para estudantes de países em desenvolvimento e economias emergentes realizarem mestrado na Universidade de Oxford, com foco em liderança.",
+  "u": "https://www.estudarfora.org.br/inscricoes-abertas-para-bolsas-integrais-de-mestrado-na-universidade-de-oxford/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Swiss Government Excellence Scholarships: bolsas de doutorado e pesquisa na Suíça",
+  "k": "pos",
   "n": [
    "pos"
   ],
   "fim": null,
   "loc": "Suíça",
   "ing": null,
-  "x": "Bolsas do governo suíço para doutorado e pesquisa, com valores de até mais de R$ 20 mil por mês.",
+  "x": "Programa de bolsas do governo suíço para doutorado e pesquisa, com valores de até mais de R$ 20 mil por mês.",
   "u": "https://www.estudarfora.org.br/bolsas-de-estudo-do-governo-suico/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Mestrado da Yenching Academy com bolsas integrais",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2026-12-06",
-  "loc": "China",
-  "ing": null,
-  "x": "Mestrado de um ano com foco interdisciplinar sobre a China, com bolsas que cobrem despesas mensais, passagens e seguro saúde.",
-  "u": "https://www.estudarfora.org.br/mestrado-china-bolsas-yenching-academy/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Prep Pós-Graduação Online",
-  "k": "curso",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Online",
-  "ing": null,
-  "x": "Curso gratuito para ajudar o aluno a se preparar para cursar uma pós-graduação no exterior.",
-  "u": "https://materiais.estudarfora.org.br/curso-prep-pos-graduacao/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Mestrado em Creative Writing: conheça opções de cursos no exterior",
-  "k": "pos",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": null,
-  "ing": null,
-  "x": "Artigo sobre cursos de mestrado em Creative Writing (Escrita Criativa) em universidades no exterior.",
-  "u": "https://www.estudarfora.org.br/creative-writing/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Mestrado no Uruguai: veja opções de cursos e universidades",
-  "k": "pos",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Uruguai",
-  "ing": null,
-  "x": "Artigo com opções de mestrado em universidades do Uruguai para estudantes internacionais, incluindo brasileiros.",
-  "u": "https://www.estudarfora.org.br/mestrado-uruguai/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Conheça o mestrado em design de jogos da NYU, a New York University",
-  "k": "pos",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Nova York, EUA",
-  "ing": null,
-  "x": "Artigo sobre o mestrado em design de jogos da New York University (NYU).",
-  "u": "https://www.estudarfora.org.br/conheca-o-mestrado-em-design-de-jogos-da-nyu-a-new-york-university/",
-  "s": "Estudar Fora",
-  "temas": [
-   "design",
-   "tecnologia"
-  ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "USC Gould School of Law, nos EUA, oferece bolsas para alunos brasileiros em Mestrado em Direito",
@@ -417,13 +293,61 @@
   "fim": null,
   "loc": "EUA",
   "ing": null,
-  "x": "Bolsas da USC Gould School of Law para alunos brasileiros no LLM (Master in Laws), mestrado em Direito.",
+  "x": "Bolsas para brasileiros no LLM (Master in Laws) internacional da USC Gould School of Law, com foco no mercado de trabalho.",
   "u": "https://www.estudarfora.org.br/bolsas-mestrado-direito-eua/",
   "s": "Estudar Fora",
   "temas": [
    "direito"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Conheça o mestrado em design de jogos da NYU, a New York University",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Nova York, EUA",
+  "ing": null,
+  "x": "Apresentação do mestrado em design de jogos da New York University, instituição ligada à escola de Artes.",
+  "u": "https://www.estudarfora.org.br/conheca-o-mestrado-em-design-de-jogos-da-nyu-a-new-york-university/",
+  "s": "Estudar Fora",
+  "temas": [
+   "design",
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Mestrado em Creative Writing: conheça opções de cursos no exterior",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Exterior",
+  "ing": null,
+  "x": "Opções de mestrado em Creative Writing (Escrita Criativa) em instituições no exterior.",
+  "u": "https://www.estudarfora.org.br/creative-writing/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Mestrado no Uruguai: veja opções de cursos e universidades",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Uruguai",
+  "ing": null,
+  "x": "Seleção de cursos de mestrado e universidades no Uruguai, país próximo ao Brasil com mais facilidade de ingresso.",
+  "u": "https://www.estudarfora.org.br/mestrado-uruguai/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Onde fazer mestrado em cibersegurança no exterior",
@@ -432,15 +356,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "Exterior",
   "ing": null,
-  "x": "Artigo sobre onde cursar mestrado em cibersegurança no exterior.",
+  "x": "Indicação de onde cursar mestrado em cibersegurança no exterior, área ligada à proteção de dados e segurança da informação.",
   "u": "https://www.estudarfora.org.br/mestrado-ciberseguranca/",
   "s": "Estudar Fora",
   "temas": [
    "tecnologia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Onde estudar Museologia no exterior?",
@@ -449,13 +373,13 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "Exterior",
   "ing": null,
-  "x": "Artigo sobre onde estudar Museologia no exterior.",
+  "x": "Indicação de instituições para estudar Museologia no exterior, área voltada à conservação e organização de acervos.",
   "u": "https://www.estudarfora.org.br/onde-estudar-museologia-no-exterior/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Inscrições abertas para bolsas parciais de doutorado na França",
@@ -466,11 +390,11 @@
   "fim": null,
   "loc": "França",
   "ing": null,
-  "x": "Programa de cofinanciamento de doutorado em cotutela para brasileiros, promovido pela Embaixada da França no Brasil. Projetos aprovados recebem subsídio por 12 meses, com valor mensal de 838 euros.",
+  "x": "Programa de cofinanciamento de doutorado em cotutela para brasileiros, com subsídio por 12 meses (consecutivos ou em dois períodos de 6 meses). O valor mencionado é de 838 euros.",
   "u": "https://www.estudarfora.org.br/doutorado-franca/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "SBW Berlin Scholarship",
@@ -482,37 +406,37 @@
   "fim": null,
   "loc": "Berlim ou Potsdam, Alemanha",
   "ing": null,
-  "x": "Financiamento integral para graduação e mestrado em áreas científicas, sociais e artísticas; exige experiência profissional ou voluntária em ONGs ou organizações sem fins lucrativos. Inscrições abertas o ano todo.",
+  "x": "Bolsa integral para graduação e mestrado em áreas científicas, sociais e artísticas. Exige experiência profissional ou voluntária em ONGs ou organizações sem fins lucrativos. Cobre taxas, acomodação/alimentação e subsídio mensal. Inscrições abertas o ano todo.",
   "u": "https://sbw.berlin/en/portfolio-items/sbw-berlin-scholarship",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Yale Young Global Scholars: bolsas de necessidade financeira",
+  "t": "Yale Young Global Scholars (bolsas de necessidade financeira)",
   "k": "bolsa",
   "n": [
    "em"
   ],
   "fim": "2027-01-06",
-  "loc": "Universidade Yale, Estados Unidos",
+  "loc": "Universidade Yale",
   "ing": null,
-  "x": "Bolsas de necessidade financeira para o curso de verão de duas semanas YYGS, para alunos do ensino médio aceitos no programa; podem cobrir até 100% do valor. Prazo Regular Decision; Early Action em 15/10.",
+  "x": "Bolsa de necessidade financeira para estudantes do ensino médio aceitos no curso de verão de duas semanas YYGS, sobre inovação, ciência e tecnologia, literatura, política e filosofia. Cobre até 100% do valor, incluindo a taxa de inscrição. Early Action (15/10) já encerrado; Regular Decision até 6 de janeiro de 2027.",
   "u": "http://globalscholars.yale.edu/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Science Ambassador Scholarship (mulheres e pessoas não binárias em STEM)",
+  "t": "Science Ambassador Scholarship (Cards Against Humanity)",
   "k": "bolsa",
   "n": [
    "grad"
   ],
-  "fim": null,
+  "fim": "2026-12-15",
   "loc": "Estados Unidos",
   "ing": null,
-  "x": "Cinco bolsas de US$ 20 mil para cobrir anuidade de graduação completa em áreas STEM nos EUA. Única exigência: pretender fazer graduação em área STEM. Prazo informado: 15 de dezembro (ano não citado no texto).",
+  "x": "Cinco bolsas de US$ 20 mil para cobrir anuidade de graduação completa em área STEM (ciência, tecnologia, engenharia e matemática) nos EUA. Destinada a mulheres e pessoas não binárias.",
   "u": "https://www.scienceambassadorscholarship.org/stem/",
   "s": "Estudar Fora",
   "af": [
@@ -522,10 +446,10 @@
    "tecnologia",
    "engenharia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "American University Emerging Global Leader Scholarship",
+  "t": "American University Emerging Global Leader Scholarship (EGLS)",
   "k": "bolsa",
   "n": [
    "grad"
@@ -533,14 +457,29 @@
   "fim": "2027-01-15",
   "loc": "Washington D.C., Estados Unidos",
   "ing": null,
-  "x": "Bolsa de graduação para estudantes internacionais com interesse em retornar ao país de origem e dedicação à mudança cívica e social, especialmente em comunidades carentes. Exige Common Application e candidatura específica com ensaios.",
+  "x": "Bolsa para estudantes internacionais que queiram graduação nos EUA, dedicados à mudança cívica e social positiva e com interesse em retornar ao país de origem. Exige Common Application e candidatura específica com ensaios. Resultados até 1º de abril de 2027.",
   "u": "http://www.american.edu/admissions/international/egls.cfm",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsas Emile Boutmy para graduação no Sciences Po",
+  "t": "International Cultural Service Program – Universidade do Oregon",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": "2027-01-15",
+  "loc": "Universidade do Oregon, Estados Unidos",
+  "ing": null,
+  "x": "Programa de serviços culturais para estudantes internacionais que participarem ativamente podem ter isenção parcial da anuidade. Inscrição no programa até 1º de fevereiro de 2027; candidatura ao curso até 15 de janeiro de 2027.",
+  "u": "https://isss.uoregon.edu/icsp",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Bolsas Emile Boutmy – Sciences Po (graduação)",
   "k": "bolsa",
   "n": [
    "grad"
@@ -548,11 +487,41 @@
   "fim": "2027-01-13",
   "loc": "Paris, França",
   "ing": null,
-  "x": "Bolsas para estudantes internacionais aceitos para graduação no Sciences Po pela primeira vez; cobrem até 100% das anuidades ou 9.500 euros. Consideram aspectos socioeconômicos e desempenho acadêmico.",
+  "x": "Apoio financeiro para estudantes internacionais aceitos na graduação do Sciences Po pela primeira vez, considerando aspectos socioeconômicos e desempenho acadêmico. Cobre até 100% das anuidades ou 9.500 euros. Prazo de mestrado (18/10 ou 29/11/2026) já encerrado.",
   "u": "https://www.sciencespo.fr/students/en/fees-funding/financial-aid/emile-boutmy-scholarship",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Bolsas de pós-graduação do DAAD – programa EPOS",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Alemanha",
+  "ing": null,
+  "x": "Bolsas de pós-graduação na Alemanha em programas de desenvolvimento econômico, voltadas a profissionais de destaque de países em desenvolvimento. Geralmente incluem valor mensal, passagens aéreas, seguro de saúde e curso preparatório de alemão. Datas limite variam conforme o programa.",
+  "u": "https://www.daad.org.br/pt/2024/03/29/programa-epos-concede-bolsas-na-area-de-desenvolvimento-sustentavel/",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Bolsas Eiffel",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": "2027-01-06",
+  "loc": "França",
+  "ing": null,
+  "x": "Bolsas do governo francês para estudantes estrangeiros realizarem mestrado ou doutorado na França. Candidatos ao mestrado devem ter até 29 anos e ao doutorado até 35 anos. As instituições devem enviar as candidaturas ao Campus France de Paris até 6 de janeiro de 2027.",
+  "u": "https://www.bresil.campusfrance.org/bolsa-eiffel-2027-2028",
+  "s": "Estudar Fora",
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Gates Cambridge Scholarships",
@@ -563,11 +532,11 @@
   "fim": "2026-12-08",
   "loc": "Universidade de Cambridge, Reino Unido",
   "ing": null,
-  "x": "Cerca de 80 bolsas para mestrado, doutorado ou um ano de pós-graduação, sendo cerca de 55 para doutorado de estudantes internacionais. Prazo de 8/12/2026 ou 6/1/2027, conforme o curso.",
-  "u": "https://www.gatescambridge.org/programme/the-university/",
+  "x": "Cerca de 80 bolsas integrais de pós-graduação (mestrado, doutorado ou programa de um ano), sendo aproximadamente 55 para estudantes internacionais. Prazo de 8 de dezembro de 2026 ou 6 de janeiro de 2027, conforme o curso.",
+  "u": "https://www.gatescambridge.org/apply/timeline/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Oxford-Weidenfeld and Hoffmann Scholarship and Leadership",
@@ -578,199 +547,26 @@
   "fim": null,
   "loc": "Universidade de Oxford, Reino Unido",
   "ing": null,
-  "x": "Bolsas integrais para mestrados selecionados de Oxford, para estudantes de países em desenvolvimento e economias emergentes, com programa de liderança, mentoria e networking. Prazos variam de dezembro a janeiro.",
+  "x": "Bolsas integrais para mestrados selecionados da Universidade de Oxford, para estudantes de países em desenvolvimento e economias emergentes, combinadas com programa de liderança, mentoria e networking. Prazos variam de dezembro a janeiro conforme o programa.",
   "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Excellence Scholarship & Opportunity Programme (ETH Zurich)",
+  "t": "DocNomads Erasmus Mundus Joint Master's Degree",
   "k": "bolsa",
   "n": [
    "pos"
   ],
-  "fim": "2026-11-30",
-  "loc": "Zurique, Suíça",
+  "fim": "2027-01-20",
+  "loc": "Portugal, Hungria e Bélgica",
   "ing": null,
-  "x": "Bolsas de mestrado, com duração média de dois anos, para estudantes internacionais na ETH Zurich. Inscrições de 1º a 30 de novembro.",
-  "u": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+  "x": "Mestrado conjunto em documentário, com dois anos de duração, gerenciado por consórcio de universidades. Oferece bolsas integrais Erasmus+ que cobrem os custos do programa (15 mil euros) e 1.400 euros mensais para manutenção.",
+  "u": "http://www.docnomads.eu/",
   "s": "Estudar Fora",
   "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Yenching Academy: bolsas integrais de mestrado",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2026-11-30",
-  "loc": "Pequim, China",
-  "ing": null,
-  "x": "Cerca de 120 bolsas integrais de mestrado da Yenching Academy (Universidade de Pequim) em pesquisas interdisciplinares sobre a China. Programa todo ministrado em inglês e com aulas de língua chinesa e viagens de estudo.",
-  "u": "https://yenchingacademy.pku.edu.cn/ADMISSIONS.htm",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Hong Kong PhD Fellowship Scheme (HKPFS)",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": "2026-12-01",
-  "loc": "Hong Kong",
-  "ing": null,
-  "x": "400 bolsas para PhD de três anos nas melhores universidades de Hong Kong, com auxílio anual de HKD 344 mil (cerca de US$ 44.150) e fundo de pesquisa de HKD 14.400.",
-  "u": "http://cerg1.ugc.edu.hk/hkpfs/index.html",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Bolsas de pós-graduação do DAAD (programa EPOS)",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Alemanha",
-  "ing": null,
-  "x": "Bolsas de pós-graduação em programas de desenvolvimento econômico para profissionais de destaque de países em desenvolvimento. Oferecem valor mensal, passagens, seguro-saúde e curso preparatório de alemão. Datas limite variam.",
-  "u": "https://www.daad.org.br/pt/2024/03/29/programa-epos-concede-bolsas-na-area-de-desenvolvimento-sustentavel/",
-  "s": "Estudar Fora",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee PagBank",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": "2027-01-05",
-  "loc": "São Paulo (SP), híbrido",
-  "ing": null,
-  "x": "Programa de 12 meses na área de Tecnologia com foco em IA e Dados. Exige graduação concluída entre dez/2019 e dez/2024, preferencialmente em Exatas, e experiência profissional prévia. Início previsto para abril de 2027.",
-  "u": "https://bit.ly/4fo44GM",
-  "s": "Seja Trainee",
-  "temas": [
-   "tecnologia",
-   "dados"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee QI Tech",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Pinheiros, São Paulo (SP), presencial",
-  "ing": 2,
-  "x": "Job rotation por áreas de Operações, com atuação em prospecção, funil de vendas e reuniões com clientes. Exige até 18 meses de formado ou conclusão prevista para o semestre atual em Administração, Economia, Engenharias, Relações Internacionais ou correlatas.",
-  "u": "https://bit.ly/st-qitech",
-  "s": "Seja Trainee",
-  "temas": [
-   "financas",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee Mottu",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Vagas em todo o país",
-  "ing": null,
-  "x": "Programa de 2 anos com trilhas em Negócios e Operacional, com possibilidade de virar sócio. Aberto a graduados até dez/2026 em Engenharias, Matemática, Física, Administração, Economia, Estatística, Direito e correlatos.",
-  "u": "https://bit.ly/st-mottu",
-  "s": "Seja Trainee",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "EY FASTPASS – Consultoria (EY Parthenon)",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Diversos escritórios no Brasil (BH, Blumenau, Brasília, Campinas, Curitiba, Fortaleza, Goiânia, Porto Alegre, Recife, Ribeirão Preto, Rio de Janeiro, Salvador e São Paulo)",
-  "ing": null,
-  "x": "Trainee de consultoria estratégica com atuação em estratégia, M&A, Corporate Finance, Due Diligence e Transformação Empresarial. Trabalho híbrido ou presencial, conforme a Linha de Serviço.",
-  "u": "https://bit.ly/st-ey-parthenon",
-  "s": "Seja Trainee",
-  "temas": [
-   "financas",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee Grupo Boticário",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": "2027-01-12",
-  "loc": "São José dos Pinhais (PR) ou São Paulo (SP), híbrido",
-  "ing": null,
-  "x": "Programa de 18 meses com 10 áreas nas trilhas Consumer (marketing e produto) e B2C (negócios e varejo). Salário de R$ 10.350/mês. Exige bacharelado concluído entre dez/2021 e dez/2024 e experiência corporativa equivalente a Analista Pleno ou Sênior.",
-  "u": "https://sejatrainee.com.br/trainee-grupo-boticario-vagas-abertas/",
-  "s": "Seja Trainee",
-  "temas": [
-   "marketing",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee Crown",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": "2027-01-23",
-  "loc": "Cabreúva (SP), presencial",
-  "ing": 2,
-  "x": "Programa de 24 meses nas áreas Comercial e de Recursos Humanos, com mentorias e projetos estratégicos. Benefícios incluem PPR, previdência privada, assistência médica e odontológica, Wellhub e refeição. Exige graduação concluída entre dez/2024 e dez/2026 em Exatas ou Humanas.",
-  "u": "https://sejatrainee.com.br/trainee-crown-vagas-abertas/",
-  "s": "Seja Trainee",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee SLC Agrícola",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": "2026-12-03",
-  "loc": "Fazendas da SLC Agrícola (diversos estados)",
-  "ing": null,
-  "x": "Programa de até 2 anos com 7 vagas em Produção Agrícola, Pecuária, Pesquisa, Mecanização, Agroindustrial, Administrativo e Nutrição. Exige ensino superior completo na formação de cada vaga, CNH B e disponibilidade para residir nas fazendas.",
-  "u": "https://sejatrainee.com.br/trainee-slc-agricola-vagas-abertas/",
-  "s": "Seja Trainee",
-  "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Next AI – Grupo OLX",
@@ -782,14 +578,60 @@
   "fim": "2026-12-04",
   "loc": "Grande São Paulo (SP)",
   "ing": null,
-  "x": "Primeiro programa de trainee em IA do grupo, com duração inicial de 12 meses e projetos de IA para diferentes áreas. Salário de R$ 12 mil/mês e benefícios como plano de saúde e odontológico, iFood e Wellhub. Exige base em programação e prática com ferramentas de IA.",
-  "u": "https://sejatrainee.com.br/trainee-next-ai-grupo-olx-vagas-abertas/",
+  "x": "Trainee de IA com 12 meses, salário de R$ 12 mil e projetos de IA em áreas da empresa. Exige base em programação e prática com ferramentas de IA.",
+  "u": "https://bit.ly/st-grupoolx",
   "s": "Seja Trainee",
+  "af": [
+   "negra",
+   "pcd",
+   "mulher"
+  ],
   "temas": [
    "tecnologia",
    "dados"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee CSU Digital 2027",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": "2026-12-21",
+  "loc": "São Paulo (SP) e região, Barueri / Faria Lima",
+  "ing": 2,
+  "x": "Programa de 24 meses com 9 vagas e salário de R$ 10 mil, CLT, nas áreas Comercial, Produtos, Marketing, Tecnologia e Finanças. Exige bacharelado e inglês fluente.",
+  "u": "https://bit.ly/st-csudigital",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "tecnologia",
+   "financas",
+   "marketing"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee PagBank",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": "2027-01-05",
+  "loc": "São Paulo (SP)",
+  "ing": null,
+  "x": "Programa de 12 meses em Tecnologia, com formação em IA e Dados e início previsto para abril de 2027. Exige graduação concluída entre dez/2019 e dez/2024 e experiência prévia.",
+  "u": "https://bit.ly/4fo44GM",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "tecnologia",
+   "dados"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Sotreq",
@@ -799,19 +641,40 @@
    "pos"
   ],
   "fim": "2026-12-21",
-  "loc": "Unidades na BA, CE, GO, MT, MG, PA, RJ e SP",
+  "loc": "Unidades em BA, CE, GO, MT, MG, PA, RJ e SP",
   "ing": 2,
-  "x": "Programa de cerca de 7 meses com imersão prática nas operações de Construção, Mineração, Energia e Petróleo & Marítimo. Exige graduação concluída entre dez/2024 e dez/2026, disponibilidade para viagens e atuação presencial em qualquer lugar do Brasil.",
+  "x": "Programa de cerca de 7 meses com imersão nas operações em Construção, Mineração, Energia e Petróleo. Exige graduação entre dez/2024 e dez/2026, inglês avançado e disponibilidade para viagens.",
   "u": "https://sejatrainee.com.br/trainee-sotreq-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "engenharia",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Trainee Solví",
+  "t": "Trainee Grupo Boticário",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": "2027-01-12",
+  "loc": "São José dos Pinhais (PR) ou São Paulo (SP)",
+  "ing": null,
+  "x": "Programa de 18 meses com salário de R$ 10.350 em 10 áreas. Exige bacharelado entre dez/2021 e dez/2024 e experiência prévia equivalente a Analista Pleno ou Sênior.",
+  "u": "https://sejatrainee.com.br/trainee-grupo-boticario-vagas-abertas/",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "marketing",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee Grupo Solví",
   "k": "emprego",
   "n": [
    "grad",
@@ -820,18 +683,18 @@
   "fim": "2027-01-15",
   "loc": "SP, RS, MG, GO, BA e PA",
   "ing": null,
-  "x": "Programa de 12 meses com 19 trilhas em áreas como Financeira, Engenharia, Comunicação, Controladoria, TI e Operações. Exige ensino superior completo entre dez/2024 e dez/2026 em Engenharia, Administração, Contábeis ou Tecnologia, com mobilidade entre cidades e estados.",
+  "x": "Programa de 12 meses com 19 trilhas em áreas como Financeira, Engenharia, Comunicação, Controladoria, TI e Operações. Exige ensino superior com formação entre dez/2024 e dez/2026.",
   "u": "https://sejatrainee.com.br/grupo-solvi-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "ambiente",
-   "engenharia",
-   "financas"
+   "engenharia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Trainee ACCIONA iXPA",
+  "t": "Trainee iXPA ACCIONA",
   "k": "emprego",
   "n": [
    "grad",
@@ -840,14 +703,113 @@
   "fim": "2027-01-17",
   "loc": "SP, ES, PR ou PB",
   "ing": 2,
-  "x": "Programa de 9 meses com pós-graduação em Gestão de Projetos pela USP e Universidad Politécnica de Madrid, somando mais de 300 horas de especialização. Preferencialmente Engenharia, Arquitetura ou áreas STEM, com formação entre dez/2022 e dez/2026.",
+  "x": "Programa de 9 meses que combina projetos de infraestrutura com pós-graduação em Gestão de Projetos pela USP e Universidad Politécnica de Madrid. Exige formação entre dez/2022 e dez/2026 e inglês avançado.",
   "u": "https://sejatrainee.com.br/trainee-acciona-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "engenharia",
    "ambiente"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee Samarco 2027",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": "2027-01-18",
+  "loc": "Germano (Mariana/MG) e Ubu (Anchieta/ES)",
+  "ing": 0,
+  "x": "Programa de 18 meses com salário de R$ 10.860 e cartão alimentação de R$ 1.100, em regime de turnos. Exige bacharelado entre dez/2022 e dez/2026 em Engenharias, Geologia ou Química. Inglês é diferencial.",
+  "u": "https://sejatrainee.com.br/trainee-samarco-vagas-abertas/",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee Crown",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": "2027-01-23",
+  "loc": "Cabreúva (SP)",
+  "ing": 2,
+  "x": "Programa de 24 meses nas áreas Comercial e Recursos Humanos, com trilha de desenvolvimento e benefícios. Exige graduação entre dez/2024 e dez/2026 e inglês avançado.",
+  "u": "https://sejatrainee.com.br/trainee-crown-vagas-abertas/",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee QI Tech",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Pinheiros (SP)",
+  "ing": 2,
+  "x": "Trainee com job rotation em Operações e atuação em prospecção de negócios e funil de vendas. Exige até 18 meses de formado ou conclusão prevista para o semestre atual e inglês avançado.",
+  "u": "https://bit.ly/st-qitech",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "financas",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Trainee Mottu",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Todo o país",
+  "ing": null,
+  "x": "Programa de 2 anos em trilhas de Negócios e Operacional, com possibilidade de virar sócio. Exige graduação até dez/2026 em Engenharias, Matemática, Física, Administração, Economia, Estatística, Direito ou correlatos.",
+  "u": "https://bit.ly/st-mottu",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "negocios",
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "EY FastPass – Consultoria (EY Parthenon)",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Brasil (escritórios em 13 cidades, incluindo São Paulo)",
+  "ing": null,
+  "x": "Vagas em consultoria estratégica com projetos de estratégia, M&A, Corporate Finance, Due Diligence e Transformação Empresarial.",
+  "u": "https://bit.ly/st-ey-parthenon",
+  "s": "Seja Trainee",
+  "af": null,
+  "temas": [
+   "financas",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Nutripura",
@@ -859,11 +821,12 @@
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Programa de 10 meses voltado à pecuária, com rotação por 5 áreas, prática no Centro de Pesquisa Nutripura e projetos em fazendas. Exige ensino superior completo em Zootecnia, Medicina Veterinária, Agronomia ou correlatas, recém-formado ou com até 2 anos de formação.",
+  "x": "Programa de 10 meses na pecuária, com rotação por 5 áreas, projetos em fazendas e mentoria. Exige ensino superior em Zootecnia, Medicina Veterinária, Agronomia ou correlatos e ser recém-formado ou ter até 2 anos de formação.",
   "u": "https://sejatrainee.com.br/trainee-nutripura-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Programa Talentos da Mineração CSN",
@@ -875,14 +838,15 @@
   "fim": null,
   "loc": "Congonhas (MG)",
   "ing": null,
-  "x": "Programa de 12 meses com vagas em Operações, Produtividade e Gerenciamento de Riscos e Investimentos, com job rotation e mentoria. Exige formação superior e/ou técnica concluída há até 4 anos e residência em Congonhas (MG).",
+  "x": "Programa de 12 meses em Operações, Produtividade e Gerenciamento de Riscos e Investimentos, com job rotation e mentoria. Exige formação superior ou técnica concluída há até 4 anos.",
   "u": "https://sejatrainee.com.br/trainee-csn-talentos-da-mineracao-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "engenharia",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Inpasa",
@@ -894,14 +858,15 @@
   "fim": null,
   "loc": "Dourados (MS) e São Paulo (SP)",
   "ing": null,
-  "x": "Vagas em Manutenção (Dourados, MS) e Comercial Backoffice (São Paulo, SP), com projetos reais e passagem por áreas do negócio. Exige graduação concluída entre dez/2024 e dez/2026 em Administração, Comércio Exterior, Engenharias ou correlatas, com disponibilidade para viagens e mudança.",
+  "x": "Vagas em Manutenção e Comercial Backoffice, com projetos reais e passagem por diferentes áreas. Exige graduação entre dez/2024 e dez/2026 e disponibilidade para viagens e mudança.",
   "u": "https://sejatrainee.com.br/trainee-inpasa-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "engenharia",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Bora Brasil",
@@ -913,87 +878,472 @@
   "fim": null,
   "loc": "Rio de Janeiro (RJ), Uberaba (MG) ou São Paulo (SP)",
   "ing": 2,
-  "x": "Vagas em Comercial, Operações e Corporativo, com job rotation, mentoria e projetos de alto impacto. Exige formação em Administração, Economia, Engenharias ou correlatas entre dez/2024 e dez/2026 e atuação presencial.",
+  "x": "Vagas em Comercial, Operações e Corporativo, com job rotation, mentoria e projetos de alto impacto. Exige formação entre dez/2024 e dez/2026 e inglês avançado.",
   "u": "https://sejatrainee.com.br/grupo-bora-brasil-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
-   "negocios",
-   "marketing"
+   "marketing",
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee Winity",
   "k": "emprego",
   "n": [
+   "em",
    "grad",
    "pos"
   ],
   "fim": null,
-  "loc": "São Paulo (SP), híbrido",
+  "loc": "São Paulo (SP)",
   "ing": null,
-  "x": "Programa com job rotation em áreas-chave, projetos de alto impacto, bônus anual de até 3 salários e plano de saúde e vale-refeição. Exige graduação completa ou cursando o último semestre em Administração, Engenharias ou Economia, com até 2 anos de formado.",
+  "x": "Programa com job rotation, projetos de alto impacto e bônus anual de até 3 salários. Exige graduação ou cursando o último semestre em Administração, Engenharias ou Economia, com até 2 anos de formado.",
   "u": "https://sejatrainee.com.br/trainee-winity-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
-   "negocios",
    "engenharia",
-   "financas"
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Fábrica de Líderes AMH (Trainee AMH)",
+  "t": "Fábrica de Líderes AMH 2027",
   "k": "emprego",
   "n": [
    "grad",
    "pos"
   ],
   "fim": null,
-  "loc": "Goiânia, Brasília, Palmas (TO) e São José do Rio Preto (SP)",
+  "loc": "Goiânia (GO), Brasília (DF), Palmas (TO) e São José do Rio Preto (SP)",
   "ing": null,
-  "x": "Programa Fábrica de Líderes 2027 em formato de job rotation, com vagas em Operação e Assistência. Salário de R$ 6.400. Exige graduação concluída nos últimos 3 anos em áreas específicas de cada vaga e disponibilidade para mudança de cidade ou estado.",
+  "x": "Programa em formato de job rotation nas vagas de Operação e Assistência, com salário de R$ 6.400. Exige graduação concluída nos últimos 3 anos e disponibilidade para mudança.",
   "u": "https://sejatrainee.com.br/fabrica-de-lideres-amh-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "saude",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Trainee SYDLE 2027",
   "k": "emprego",
   "n": [
+   "em",
    "grad",
    "pos"
   ],
   "fim": null,
-  "loc": "Belo Horizonte (MG), com testes em Lavras, São João del-Rei e Viçosa",
+  "loc": "Belo Horizonte (MG)",
   "ing": null,
-  "x": "Programa para estudantes e recém-formados em empresa de tecnologia. Exige ser graduado ou estudante de curso de longa duração, com carga de 20h a 30h semanais para alunos e 40h para formados. Nenhuma experiência prévia é exigida.",
+  "x": "Programa para estudantes e recém-formados em tecnologia, com seleção em 3 etapas. Exige graduação ou curso de longa duração em andamento; não exige experiência prévia.",
   "u": "https://sejatrainee.com.br/trainee-sydle-vagas-abertas/",
   "s": "Seja Trainee",
+  "af": null,
   "temas": [
    "tecnologia",
    "engenharia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Vestibular Cederj 2027/1 - Graduação semipresencial gratuita",
+  "t": "Vestibular Cederj 2027/1 - confirmação e validação da inscrição",
   "k": "acesso",
   "n": [
    "em"
   ],
   "fim": "2026-12-04",
-  "loc": "Estado do Rio de Janeiro (polos regionais)",
+  "loc": "Rio de Janeiro (polos regionais em diversas regiões do estado)",
   "ing": null,
-  "x": "Vestibular para cursos de graduação gratuitos e semipresenciais. As inscrições pela internet foram prorrogadas até 15/11; ainda estão abertas a correção de dados (até 02/12) e a confirmação e validação da inscrição (até 04/12). A prova será em 06/12.",
-  "u": "https://cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
+  "x": "Graduação gratuita semipresencial pelo Consórcio Cederj. Período para confirmar e validar a inscrição com impressão do comprovante vai de 30/11 a 04/12.",
+  "u": "https://www.provaecomprova.com/vestcederj/inscricao/",
   "s": "Cederj",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Cátedra Jorge Amado",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Programa de cooperação internacional com Cuba voltado a bolsas e auxílios para estudo e pesquisa.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Capes/MES-Cuba - Projetos",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Cuba",
+  "ing": null,
+  "x": "Apoio a projetos de cooperação acadêmica entre Brasil e Cuba.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-projetos",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/MES-CUBA - Docentes",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Cuba",
+  "ing": null,
+  "x": "Apoio à mobilidade de docentes no âmbito da cooperação Brasil-Cuba.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/mes-docentes",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/Cofecub",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "França",
+  "ing": null,
+  "x": "Cooperação científica Brasil-França para projetos e mobilidade acadêmica.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/cofecub",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/Purdue para Projetos Conjuntos de Pesquisa",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Estados Unidos",
+  "ing": null,
+  "x": "Apoio a projetos conjuntos de pesquisa entre instituições brasileiras e a Universidade Purdue.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-purdue-para-projetos-conjuntos-de-pesquisa",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Pé-de-meia Licenciaturas",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Programa de incentivo financeiro a estudantes de licenciaturas.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/pe-de-meia-licenciaturas",
+  "s": "CAPES",
+  "temas": [
+   "educacao"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Bolsas para Pesquisa CAPES/Humboldt",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Alemanha",
+  "ing": null,
+  "x": "Bolsas para pesquisa na Alemanha em parceria com a Fundação Alexander von Humboldt.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/alemanha/programa-bolsas-para-pesquisa-capeshumboldt",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa AURORA - Continuidade da Trajetória de Mães Cientistas",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Programa que apoia a continuidade da trajetória científica de mães pesquisadoras.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/programa-aurora",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Cátedra Maison du Brésil",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "França",
+  "ing": null,
+  "x": "Cátedra de cooperação acadêmica Brasil-França.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-catedra-maison-du-bresil",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/Brafitec",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "França",
+  "ing": null,
+  "x": "Programa de cooperação em engenharia com instituições francesas.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/franca/programa-capes-brafitec",
+  "s": "CAPES",
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/AUGM",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Mercosul e países associados",
+  "ing": null,
+  "x": "Programa de mobilidade acadêmica no âmbito da AUGM.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-capes-augm",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/MATH-AMSUD",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "América do Sul",
+  "ing": null,
+  "x": "Cooperação em pesquisa matemática entre países da América do Sul.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-math-amsud",
+  "s": "CAPES",
+  "temas": [
+   "dados"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/STIC-AMSUD",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "América do Sul",
+  "ing": null,
+  "x": "Cooperação em pesquisa em tecnologias da informação e comunicação na América do Sul.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-stic-amsud-capes",
+  "s": "CAPES",
+  "temas": [
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/CLIMAT-AMSUD",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "América do Sul",
+  "ing": null,
+  "x": "Cooperação em pesquisa sobre clima entre países da América do Sul.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-climat-amsud",
+  "s": "CAPES",
+  "temas": [
+   "ambiente"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Desenvolvimento da Pós-Graduação (PDPG) – Formação Profissional de Nutricionistas",
+  "k": "pos",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Fomento à pós-graduação para formação profissional de nutricionistas.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/programa-de-desenvolvimento-da-pos-graduacao-pdpg-formacao-profissional-de-nutricionistas",
+  "s": "CAPES",
+  "temas": [
+   "saude"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Caminhos Amefricanos",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Programa de cooperação acadêmica multinacional.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-caminhos-amefricanos",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa CAPES/Universidade em Buffalo (CAPES/UB) - Professor Visitante",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Estados Unidos",
+  "ing": null,
+  "x": "Apoio à vinda ou ida de professores visitantes com a Universidade de Buffalo.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-capes-universidade-em-buffalo-capes-ub-professor-visitante",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Doutorado-sanduíche no Exterior (PDSE)",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Exterior",
+  "ing": null,
+  "x": "Bolsas para doutorandos realizarem estágio de pesquisa no exterior.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/programa-de-doutorado-sanduiche-no-exterior-pdse",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Rede de Pesquisa e Desenvolvimento da Amazônia Legal",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Amazônia Legal",
+  "ing": null,
+  "x": "Rede de pesquisa e desenvolvimento para a região da Amazônia Legal.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
+  "s": "CAPES",
+  "temas": [
+   "ambiente"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Rede de Pesquisa e Desenvolvimento da Região Nordeste",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Região Nordeste",
+  "ing": null,
+  "x": "Rede de pesquisa e desenvolvimento para a região Nordeste.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/redes-de-pesquisa-e-desenvolvimento/programa-rede-de-pesquisa-e-desenvolvimento-da-regiao-nordeste",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Desenvolvimento Acadêmico Indígena (PDAI)",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Programa de desenvolvimento acadêmico voltado a povos indígenas.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/desenvolvimento-regional/programa-de-desenvolvimento-academico-indigena-pdai",
+  "s": "CAPES",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa OBEDUC-EI - Observatório da Educação Especial Inclusiva",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Observatório de pesquisa em educação especial inclusiva.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/observatorio-da-educacao-especial-inclusiva-obeduc-ei",
+  "s": "CAPES",
+  "temas": [
+   "educacao"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Plano Nacional de Formação de Professores da Educação Básica (Parfor)",
+  "k": "bolsa",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Plano nacional de formação gratuita em nível superior para professores da educação básica.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/educacao-basica/parfor/parfor",
+  "s": "CAPES",
+  "temas": [
+   "educacao"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "CAPES/CNJ - Apoio a Pesquisas Judiciárias Constitucionais",
+  "k": "bolsa",
+  "n": [
+   "pos"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Apoio a pesquisas sobre temas judiciários e constitucionais em parceria com o CNJ.",
+  "u": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/programas-estrategicos/formacao-de-recursos-humanos-em-areas-estrategicas/capes-cnj-apoio-a-pesquisas-judiciarias-constitucionais",
+  "s": "CAPES",
+  "temas": [
+   "direito"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Venda mais nas redes sociais",
@@ -1006,14 +1356,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 8h sobre vendas nas redes sociais.",
+  "x": "Curso gratuito autoinstrucional de 8h sobre vendas nas redes sociais.",
   "u": "https://loja.sebrae.com.br/venda-mais-nas-redes-sociais-a0jbl000001euq1uae",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "marketing",
-   "negocios"
+   "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Precificação na prática",
@@ -1026,13 +1375,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 12h sobre precificação.",
+  "x": "Curso gratuito autoinstrucional de 12h sobre precificação.",
   "u": "https://loja.sebrae.com.br/precificac-o-na-pratica-a0jbl000001igxtuac",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Liderar para crescer",
@@ -1045,13 +1394,11 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 10h sobre liderança.",
+  "x": "Curso gratuito autoinstrucional de 10h sobre liderança.",
   "u": "https://loja.sebrae.com.br/liderar-para-crescer-a0jbl000001kialuay",
-  "s": "Sebrae loja - Cursos EAD",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Gestão financeira",
@@ -1064,13 +1411,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre gestão financeira.",
+  "x": "Curso gratuito online de 10h sobre gestão financeira.",
   "u": "https://loja.sebrae.com.br/gest-o-financeira-1-372000026927",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing digital e redes sociais",
@@ -1083,13 +1430,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 7h sobre marketing digital e redes sociais.",
+  "x": "Curso gratuito online de 7h sobre marketing digital e redes sociais.",
   "u": "https://loja.sebrae.com.br/marketing-digital-e-redes-sociais-1-372000114127",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Gestão de pessoas",
@@ -1102,13 +1449,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 8h sobre gestão de pessoas.",
+  "x": "Curso gratuito online de 8h sobre gestão de pessoas.",
   "u": "https://loja.sebrae.com.br/gest-o-de-pessoas-1-371440100237",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing digital para sua empresa: primeiros passos",
@@ -1121,13 +1468,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 9h com os primeiros passos em marketing digital.",
+  "x": "Curso gratuito online de 9h com os primeiros passos em marketing digital.",
   "u": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-primeiros-passos-1-372000031607",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Atendimento ao cliente",
@@ -1140,13 +1487,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 8h sobre atendimento ao cliente.",
+  "x": "Curso gratuito online de 8h sobre atendimento ao cliente.",
   "u": "https://loja.sebrae.com.br/atendimento-ao-cliente-1-372000017766",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Como definir preço de venda",
@@ -1159,13 +1506,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 6h sobre definição de preço de venda.",
+  "x": "Curso gratuito online de 6h sobre definição de preço de venda.",
   "u": "https://loja.sebrae.com.br/como-definir-o-preco-de-venda-1-371440103446",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Aprender a empreender",
@@ -1178,13 +1525,11 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 16h para aprender a empreender.",
+  "x": "Curso gratuito online de 16h sobre empreendedorismo.",
   "u": "https://loja.sebrae.com.br/aprender-a-empreender-1-372000001028",
-  "s": "Sebrae loja - Cursos EAD",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Curso de Exportação",
@@ -1197,13 +1542,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 20h sobre exportação.",
+  "x": "Curso gratuito online de 20h sobre exportação.",
   "u": "https://loja.sebrae.com.br/curso-de-exportac-o-1-a0jbl000001h2u2uaa",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Dropshipping",
@@ -1216,14 +1561,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 7h sobre dropshipping.",
+  "x": "Curso gratuito online de 7h sobre dropshipping.",
   "u": "https://loja.sebrae.com.br/dropshipping-1-a0jv2000004pwbtmag",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "marketing",
-   "negocios"
+   "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Atendimento inclusivo PCD e neurodiversidade",
@@ -1236,11 +1580,11 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre atendimento inclusivo a PCD e neurodiversidade.",
+  "x": "Curso gratuito online de 3h sobre atendimento inclusivo a PCD e neurodiversidade.",
   "u": "https://loja.sebrae.com.br/atendimento-inclusivo-pcd-e-neurodiversidade-1-a0jv2000003uisfmaa",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Análise de resultados em marketing digital",
@@ -1253,14 +1597,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 7h sobre análise de resultados de marketing digital.",
+  "x": "Curso gratuito online de 7h sobre análise de resultados em marketing digital.",
   "u": "https://loja.sebrae.com.br/analise-de-resultados-em-marketing-digital-1-372000114120",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing",
    "dados"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing digital para sua empresa: equipe comercial",
@@ -1273,33 +1617,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre marketing digital para a equipe comercial.",
+  "x": "Curso gratuito online de 10h sobre marketing digital para equipe comercial.",
   "u": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-equipe-comercial-1-372000031611",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "O que fazer para começar a vender online?",
-  "k": "empreender",
-  "n": [
-   "em",
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Remoto",
-  "ing": null,
-  "x": "Curso online gratuito de 7h para começar a vender online.",
-  "u": "https://loja.sebrae.com.br/catalog/product/view/id/205958/s/o-que-fazer-para-comecar-a-vender-online-1-3713589375/category/42/",
-  "s": "Sebrae loja - Cursos EAD",
-  "temas": [
-   "marketing",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing digital para sua empresa: reforçando sua presença",
@@ -1312,13 +1636,32 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito sobre presença digital da empresa (duração não informada).",
+  "x": "Curso gratuito online sobre presença digital da empresa (carga horária indicada como 0h no texto).",
   "u": "https://loja.sebrae.com.br/marketing-digital-para-sua-empresa-reforcando-sua-presenca-1-377235868",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "O que fazer para começar a vender online?",
+  "k": "empreender",
+  "n": [
+   "em",
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Remoto",
+  "ing": null,
+  "x": "Curso gratuito online de 7h sobre como começar a vender online.",
+  "u": "https://loja.sebrae.com.br/catalog/product/view/id/205958/s/o-que-fazer-para-comecar-a-vender-online-1-3713589375/category/42/",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
+  "temas": [
+   "marketing"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing digital: estratégias e aplicações para conquistar clientes",
@@ -1331,13 +1674,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 8h sobre estratégias de marketing digital.",
+  "x": "Curso gratuito online de 8h sobre estratégias de marketing digital para conquistar clientes.",
   "u": "https://loja.sebrae.com.br/marketing-digital-estrategias-e-praticas-para-conquistar-clientes-1-372000110038",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Customer success - Como conquistar e manter clientes",
@@ -1350,14 +1693,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre conquista e retenção de clientes.",
+  "x": "Curso gratuito online de 10h sobre como conquistar e manter clientes.",
   "u": "https://loja.sebrae.com.br/customer-success-como-conquistar-e-manter-clientes-1-372000017996",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "negocios",
-   "marketing"
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Passo a passo para alcançar o sucesso financeiro",
@@ -1370,13 +1712,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 1h sobre sucesso financeiro.",
+  "x": "Curso gratuito online de 1h sobre sucesso financeiro.",
   "u": "https://loja.sebrae.com.br/passo-a-passo-para-alcancar-o-sucesso-financeiro-1-372000019237",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Faça suas redes bombarem com o Canva",
@@ -1389,14 +1731,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre uso do Canva nas redes sociais.",
+  "x": "Curso gratuito online de 2h sobre uso do Canva nas redes sociais.",
   "u": "https://loja.sebrae.com.br/faca-suas-redes-bombarem-com-o-canva-1-372000090794",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "design",
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Neuromarketing",
@@ -1409,13 +1751,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 12h sobre neuromarketing.",
+  "x": "Curso gratuito online de 12h sobre neuromarketing.",
   "u": "https://loja.sebrae.com.br/neuromarketing-1-312000052125",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing nas Mídias Sociais",
@@ -1428,13 +1770,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre marketing nas mídias sociais.",
+  "x": "Curso gratuito online de 10h sobre marketing nas mídias sociais.",
   "u": "https://loja.sebrae.com.br/marketing-nas-midias-sociais-1-312000052129",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Marketing e Negociação Internacional",
@@ -1447,14 +1789,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 8h sobre marketing e negociação internacional.",
+  "x": "Curso gratuito online de 8h sobre marketing e negociação internacional.",
   "u": "https://loja.sebrae.com.br/marketing-e-negociac-o-internacional-1-312000051012",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Arquétipos de marca",
@@ -1467,14 +1809,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre arquétipos de marca.",
+  "x": "Curso gratuito online de 10h sobre arquétipos de marca.",
   "u": "https://loja.sebrae.com.br/arquetipos-de-marca-1-372000067318",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing",
    "design"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Avaliando as vendas do seu negócio",
@@ -1487,14 +1829,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h para avaliar as vendas do negócio.",
+  "x": "Curso gratuito online de 2h sobre avaliação de vendas.",
   "u": "https://loja.sebrae.com.br/avaliando-as-vendas-do-seu-negocio-1-302000002226",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "negocios",
-   "dados"
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Comunicação no processo de vendas para pequenos negócios",
@@ -1507,14 +1848,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 7h sobre comunicação em vendas.",
+  "x": "Curso gratuito online de 7h sobre comunicação em vendas para pequenos negócios.",
   "u": "https://loja.sebrae.com.br/comunicac-o-no-processo-de-vendas-para-pequenos-negocios-1-372000053300",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "negocios",
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Gestão estratégica para comércio eletrônico",
@@ -1527,14 +1867,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre gestão de comércio eletrônico.",
+  "x": "Curso gratuito online de 3h sobre gestão estratégica para comércio eletrônico.",
   "u": "https://loja.sebrae.com.br/gest-o-estrategica-para-comercio-eletronico-1-372000026926",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "negocios",
-   "marketing"
+   "tecnologia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Reforma Tributária",
@@ -1547,14 +1887,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre a reforma tributária.",
+  "x": "Curso gratuito online de 3h sobre a Reforma Tributária.",
   "u": "https://loja.sebrae.com.br/reforma-tributaria-1-372000123006",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas",
    "direito"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Planejamento financeiro para acesso ao crédito",
@@ -1567,13 +1907,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre planejamento financeiro para crédito.",
+  "x": "Curso gratuito online de 10h sobre planejamento financeiro para acesso ao crédito.",
   "u": "https://loja.sebrae.com.br/planejamento-financeiro-para-acesso-ao-credito-1-372000113579",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Para onde vai meu dinheiro?",
@@ -1586,13 +1926,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre controle de gastos.",
+  "x": "Curso gratuito online de 3h sobre controle de gastos pessoais e financeiros.",
   "u": "https://loja.sebrae.com.br/para-onde-vai-meu-dinheiro-1-3712431840",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Gestão Financeira - Parceria BNB",
@@ -1605,13 +1945,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 6h sobre gestão financeira, em parceria com o BNB.",
+  "x": "Curso gratuito online de 6h sobre gestão financeira, em parceria com o BNB.",
   "u": "https://loja.sebrae.com.br/gest-o-financeira-parceria-bnb-1-3712442929",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Estratégia financeira para o crescimento",
@@ -1624,13 +1964,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre estratégia financeira para crescer.",
+  "x": "Curso gratuito online de 2h sobre estratégia financeira para crescimento.",
   "u": "https://loja.sebrae.com.br/estrategia-financeira-para-o-crescimento-1-372000018036",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Modelagem financeira para startups",
@@ -1643,13 +1983,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre modelagem financeira para startups.",
+  "x": "Curso gratuito online de 2h sobre modelagem financeira para startups.",
   "u": "https://loja.sebrae.com.br/modelagem-financeira-para-startups-1-372000019235",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Captação de recursos - DESCOMPLICA",
@@ -1662,13 +2002,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 24h sobre captação de recursos.",
+  "x": "Curso gratuito online de 24h sobre captação de recursos.",
   "u": "https://loja.sebrae.com.br/captac-o-de-recursos-descomplica-1-372000075989",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Controle da movimentação financeira",
@@ -1681,13 +2021,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre controle da movimentação financeira.",
+  "x": "Curso gratuito online de 2h sobre controle da movimentação financeira.",
   "u": "https://loja.sebrae.com.br/controle-da-movimentac-o-financeira-1-302000002221",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Fluxo de caixa como ferramenta de gestão para o seu negócio",
@@ -1700,13 +2040,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre fluxo de caixa como ferramenta de gestão.",
+  "x": "Curso gratuito online de 2h sobre fluxo de caixa como ferramenta de gestão.",
   "u": "https://loja.sebrae.com.br/fluxo-de-caixa-como-ferramenta-de-gest-o-para-o-seu-negocio-1-302000001660",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Renegociação de dívidas",
@@ -1719,13 +2059,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre renegociação de dívidas.",
+  "x": "Curso gratuito online de 3h sobre renegociação de dívidas.",
   "u": "https://loja.sebrae.com.br/renegociac-o-de-dividas-1-372000069343",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Fluxo de Caixa para Beleza",
@@ -1738,13 +2078,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre fluxo de caixa para o setor de beleza.",
+  "x": "Curso gratuito online de 3h sobre fluxo de caixa para o setor de beleza.",
   "u": "https://loja.sebrae.com.br/fluxo-de-caixa-para-beleza-1-372000069340",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Fluxo de caixa para moda",
@@ -1757,13 +2097,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre fluxo de caixa para o setor de moda.",
+  "x": "Curso gratuito online de 3h sobre fluxo de caixa para o setor de moda.",
   "u": "https://loja.sebrae.com.br/fluxo-de-caixa-para-moda-1-372000069339",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Preço de vendas para beleza",
@@ -1776,13 +2116,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre preço de vendas para beleza.",
+  "x": "Curso gratuito online de 3h sobre preço de vendas para o setor de beleza.",
   "u": "https://loja.sebrae.com.br/preco-de-vendas-para-beleza-1-372000069337",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Preço de vendas para alimentação fora do lar",
@@ -1795,13 +2135,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre preço de vendas para alimentação fora do lar.",
+  "x": "Curso gratuito online de 3h sobre preço de vendas para alimentação fora do lar.",
   "u": "https://loja.sebrae.com.br/preco-de-vendas-para-alimentac-o-fora-do-lar-1-372000069338",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Preço de vendas para moda",
@@ -1814,13 +2154,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 3h sobre preço de vendas para moda.",
+  "x": "Curso gratuito online de 3h sobre preço de vendas para o setor de moda.",
   "u": "https://loja.sebrae.com.br/preco-de-vendas-para-moda-1-372000069336",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Custos para produzir no campo",
@@ -1833,13 +2173,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 4h sobre custos de produção no campo.",
+  "x": "Curso gratuito online de 4h sobre custos de produção no campo.",
   "u": "https://loja.sebrae.com.br/custos-para-produzir-no-campo-1-372000026895",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Como controlar o fluxo de caixa",
@@ -1852,13 +2192,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 10h sobre controle do fluxo de caixa.",
+  "x": "Curso gratuito online de 10h sobre controle do fluxo de caixa.",
   "u": "https://loja.sebrae.com.br/como-controlar-o-fluxo-de-caixa-1-2151",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Educação financeira empresarial",
@@ -1871,13 +2211,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 2h sobre educação financeira empresarial.",
+  "x": "Curso gratuito online de 2h sobre educação financeira empresarial.",
   "u": "https://loja.sebrae.com.br/educac-o-financeira-empresarial-1-372000018001",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "financas"
+   "financas",
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Microcrédito consciente",
@@ -1890,13 +2231,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso online gratuito de 4h sobre uso consciente do microcrédito.",
+  "x": "Curso gratuito online de 4h sobre microcrédito consciente.",
   "u": "https://loja.sebrae.com.br/microcredito-consciente-1-372000027024",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Faça da comunicação um recurso para melhorar suas vendas - chatbot",
@@ -1909,14 +2250,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre comunicação para vendas.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre comunicação e vendas.",
   "u": "https://loja.sebrae.com.br/faca-da-comunicac-o-um-recurso-para-melhorar-suas-vendas-chatbot-372000031521",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "negocios",
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Presença digital: como construir a sua e qual a importância - chatbot",
@@ -1929,13 +2269,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre presença digital.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre presença digital.",
   "u": "https://loja.sebrae.com.br/presenca-digital-como-construir-a-sua-e-qual-a-importancia-chatbot-372000031448",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Curso de gestão - Indicadores para seu negócio",
@@ -1948,14 +2288,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h sobre indicadores de gestão.",
+  "x": "Curso gratuito autoinstrucional de 2h sobre indicadores de gestão.",
   "u": "https://loja.sebrae.com.br/curso-de-gest-o-indicadores-para-seu-negocio-372000005125",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "negocios",
-   "dados"
+   "dados",
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Formalização da propriedade rural: por onde começar? - Chatbot",
@@ -1968,13 +2308,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre formalização da propriedade rural.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre formalização da propriedade rural.",
   "u": "https://loja.sebrae.com.br/formalizac-o-da-propriedade-rural-por-onde-comecar-chatbot-372000021558",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "direito"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Aprenda a vender pela internet com marketing digital",
@@ -1987,13 +2327,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h sobre vendas pela internet.",
+  "x": "Curso gratuito autoinstrucional de 2h sobre vendas pela internet.",
   "u": "https://loja.sebrae.com.br/aprenda-a-vender-pela-internet-com-marketing-digital-372000005127",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Alcance seu cliente melhorando a divulgação do seu negócio - chatbot",
@@ -2006,13 +2346,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre divulgação do negócio.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre divulgação do negócio.",
   "u": "https://loja.sebrae.com.br/alcance-seu-cliente-melhorando-a-divulgac-o-do-seu-negocio-chatbot-372000032280",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Conhecendo e valorizando o seu cliente",
@@ -2025,14 +2365,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h sobre relacionamento com o cliente.",
+  "x": "Curso gratuito autoinstrucional de 2h sobre relacionamento com o cliente.",
   "u": "https://loja.sebrae.com.br/conhecendo-e-valorizando-o-seu-cliente-372000005119",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
-   "marketing",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "O caminho para a formalização: benefícios e responsabilidades - Chatbot",
@@ -2045,13 +2384,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre formalização de negócios.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre benefícios e responsabilidades da formalização.",
   "u": "https://loja.sebrae.com.br/o-caminho-para-a-formalizac-o-beneficios-e-responsabilidades-chatbot-372000005128",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "direito"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "A formação de preço para o meu tipo de negócio - Chatbot",
@@ -2064,13 +2403,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre formação de preço.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre formação de preço.",
   "u": "https://loja.sebrae.com.br/a-formac-o-de-preco-para-o-meu-tipo-de-negocio-chatbot-372000005116",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Quando e como captar recursos para negócios criativos? - Chatbot",
@@ -2083,14 +2422,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre captação de recursos para negócios criativos.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre captação de recursos para negócios criativos.",
   "u": "https://loja.sebrae.com.br/quando-e-como-captar-recursos-para-negocios-criativos-chatbot-372000018677",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "financas",
    "design"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Faça do Facebook uma ferramenta para aumentar as vendas - chatbot",
@@ -2103,13 +2442,13 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h, via chatbot, sobre vendas pelo Facebook.",
+  "x": "Curso gratuito autoinstrucional de 2h, via chatbot, sobre vendas pelo Facebook.",
   "u": "https://loja.sebrae.com.br/faca-do-facebook-uma-ferramenta-para-aumentar-as-vendas-chatbot-372000032283",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Desenquadramento do MEI e novas possibilidades de tributação",
@@ -2122,14 +2461,14 @@
   "fim": null,
   "loc": "Remoto",
   "ing": null,
-  "x": "Curso autoinstrucional gratuito de 2h sobre desenquadramento do MEI e tributação.",
+  "x": "Curso gratuito autoinstrucional de 2h sobre desenquadramento do MEI e tributação.",
   "u": "https://loja.sebrae.com.br/desenquadramento-do-mei-e-novas-possibilidades-de-tributac-o-372000005122",
-  "s": "Sebrae loja - Cursos EAD",
+  "s": "Sebrae - Loja Sebrae (Cursos EAD)",
   "temas": [
    "direito",
    "financas"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Atitudes empreendedoras e tipos de empreendedorismo",
@@ -2140,15 +2479,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 10h sobre atitudes empreendedoras e tipos de empreendedorismo.",
   "u": "https://loja.sebrae.com.br/atitudes-empreendedoras-e-tipos-de-empreendedorismo-1-372000000953",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "O mundo do trabalho",
@@ -2159,15 +2498,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 6h sobre o mundo do trabalho.",
   "u": "https://loja.sebrae.com.br/o-mundo-do-trabalho-1-372000000954",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Bora empreender",
@@ -2178,15 +2517,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 40h sobre empreendedorismo.",
   "u": "https://loja.sebrae.com.br/bora-empreender-1-372000002538",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Palestra empreendedorismo em dois tempos",
@@ -2197,15 +2536,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Palestra online gratuita de 2h sobre empreendedorismo.",
   "u": "https://loja.sebrae.com.br/palestra-empreendedorismo-em-dois-tempos-1-372000027100",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Formação pedagógica: empreendedorismo e BNCC",
@@ -2216,16 +2555,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 40h de formação pedagógica sobre empreendedorismo e BNCC.",
   "u": "https://loja.sebrae.com.br/formac-o-pedagogica-empreendedorismo-e-bncc-1-372000029108",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
-   "educacao",
-   "negocios"
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 1º ano - Descobertas empreendedoras no jardim sensorial",
@@ -2236,16 +2574,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 1º ano sobre descobertas empreendedoras no jardim sensorial.",
   "u": "https://loja.sebrae.com.br/jepp-professor-1-ano-descobertas-empreendedoras-no-jardim-sensorial-1-372000031272",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
-   "educacao",
-   "negocios"
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 2º ano - Descobrindo alimentos e temperos naturais",
@@ -2256,16 +2593,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 2º ano sobre alimentos e temperos naturais.",
   "u": "https://loja.sebrae.com.br/jepp-professor-2-ano-descobrindo-alimentos-e-temperos-naturais-1-372000031273",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
-   "educacao",
-   "negocios"
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 3º ano - Brinquedos ecológicos",
@@ -2276,16 +2612,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 3º ano sobre brinquedos ecológicos.",
   "u": "https://loja.sebrae.com.br/jepp-professor-3-ano-brinquedos-ecologicos-1-372000031275",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "educacao",
    "ambiente"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 4º ano - Produções culturais criativas",
@@ -2296,16 +2632,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 4º ano sobre produções culturais criativas.",
   "u": "https://loja.sebrae.com.br/jepp-professor-4-ano-producoes-culturais-criativas-1-372000031276",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "educacao",
    "design"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 5º ano - Sabores e cores regionais",
@@ -2316,16 +2652,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 5º ano sobre sabores e cores regionais.",
   "u": "https://loja.sebrae.com.br/jepp-professor-5-ano-sabores-e-cores-regionais-1-372000031277",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
-   "educacao",
-   "design"
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "JEPP - Professor - 6º ano - Soluções sustentáveis",
@@ -2336,16 +2671,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": null,
+  "loc": "online",
   "ing": null,
   "x": "Curso online gratuito de 15h para professores do 6º ano sobre soluções sustentáveis.",
   "u": "https://loja.sebrae.com.br/jepp-professor-6-ano-solucoes-sustentaveis-1-372000031278",
-  "s": "Sebrae loja, educação empreendedora",
+  "s": "Sebrae - Loja Educação Empreendedora",
   "temas": [
    "educacao",
    "ambiente"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Imersão Empreendedora Sebrae",
@@ -2356,15 +2691,13 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito online sobre empreendedorismo (duração informada: 0h).",
+  "x": "Curso online gratuito de imersão em empreendedorismo. Duração não informada no texto.",
   "u": "https://loja.sebrae.com.br/imers-o-empreendedora-sebrae-1-3714474115",
-  "s": "Sebrae loja, artesão",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "s": "Sebrae Loja - Artesão",
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Emissor NF-e Sebrae",
@@ -2375,16 +2708,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito online de 2h sobre emissão de nota fiscal eletrônica (NF-e).",
+  "x": "Curso autoinstrucional gratuito de 2h sobre emissão de nota fiscal eletrônica (NF-e), na categoria Leis.",
   "u": "https://loja.sebrae.com.br/emissor-nf-e-sebrae-1-272000104774",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
-   "financas",
    "direito"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Solução Advogados Sebrae RJ-OAB",
@@ -2395,16 +2727,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito online de 30h na área de empreendedorismo com foco jurídico (Sebrae RJ-OAB).",
+  "x": "Curso online gratuito de 30h na categoria Empreendedorismo, voltado a advogados (OAB).",
   "u": "https://loja.sebrae.com.br/soluc-o-advogados-oab-1-372000083946",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
    "direito",
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Imersão Empreendedora em IA - Always On",
@@ -2415,16 +2747,36 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito autoinstrucional de 5h sobre empreendedorismo e inteligência artificial.",
+  "x": "Curso online gratuito de 5h sobre empreendedorismo com inteligência artificial.",
   "u": "https://loja.sebrae.com.br/imers-o-empreendedora-em-ia-always-on-1-3714337296",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
-   "tecnologia",
-   "negocios"
+   "negocios",
+   "tecnologia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Imersão Empreendedora em IA - Always On",
+  "k": "empreender",
+  "n": [
+   "em",
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Online",
+  "ing": null,
+  "x": "Curso autoinstrucional gratuito de 15h sobre empreendedorismo com inteligência artificial.",
+  "u": "https://loja.sebrae.com.br/imers-o-empreendedora-em-ia-always-on-1-372000110370",
+  "s": "Sebrae Loja - Artesão",
+  "temas": [
+   "negocios",
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Tendências: o futuro do seu negócio",
@@ -2435,16 +2787,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito autoinstrucional de 2h sobre tendências de mercado para negócios.",
+  "x": "Curso autoinstrucional gratuito de 2h sobre tendências para o futuro do negócio, na categoria Mercado e Vendas.",
   "u": "https://loja.sebrae.com.br/tendencias-o-futuro-do-seu-negocio-a0jv2000003x9gfmaa",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
-   "negocios",
-   "marketing"
+   "marketing",
+   "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Tendências: o futuro do seu negócio - chatbot",
@@ -2455,95 +2807,16 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito autoinstrucional de 2h sobre tendências de negócios com foco em chatbot.",
+  "x": "Curso autoinstrucional gratuito de 2h sobre tendências do negócio com foco em chatbot, na categoria Mercado e Vendas.",
   "u": "https://loja.sebrae.com.br/tendencias-o-futuro-do-seu-negocio-chatbot-372000031449",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
-   "tecnologia",
-   "marketing"
+   "marketing",
+   "tecnologia"
   ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Imersão Empreendedora em IA - Always On",
-  "k": "empreender",
-  "n": [
-   "em",
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "online",
-  "ing": null,
-  "x": "Curso gratuito autoinstrucional de 15h sobre empreendedorismo e inteligência artificial.",
-  "u": "https://loja.sebrae.com.br/imers-o-empreendedora-em-ia-always-on-1-372000110370",
-  "s": "Sebrae loja, artesão",
-  "temas": [
-   "tecnologia",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Seja mestre na gestão do seu tempo",
-  "k": "empreender",
-  "n": [
-   "em",
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "online",
-  "ing": null,
-  "x": "Curso gratuito autoinstrucional de 2h sobre gestão do tempo para empreendedores.",
-  "u": "https://loja.sebrae.com.br/seja-mestre-na-gest-o-do-seu-tempo-a0jv2000003x8jbmay",
-  "s": "Sebrae loja, artesão",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Desenquadramento do MEI e novas possibilidades de tributação",
-  "k": "empreender",
-  "n": [
-   "em",
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "online",
-  "ing": null,
-  "x": "Curso gratuito online de 2h sobre desenquadramento do MEI e opções de tributação.",
-  "u": "https://loja.sebrae.com.br/desenquadramento-do-mei-e-novas-possibilidades-de-tributac-o-a0jv2000000h5ccmaq",
-  "s": "Sebrae loja, artesão",
-  "temas": [
-   "financas",
-   "direito"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Como ter ideias criativas e inovar na prática?",
-  "k": "empreender",
-  "n": [
-   "em",
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "online",
-  "ing": null,
-  "x": "Curso gratuito online de 1h sobre criatividade e inovação na prática.",
-  "u": "https://loja.sebrae.com.br/como-ter-ideias-criativas-e-inovar-na-pratica-1-372000025980",
-  "s": "Sebrae loja, artesão",
-  "temas": [
-   "negocios",
-   "design"
-  ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Análise de métricas nas vendas on-line",
@@ -2554,69 +2827,128 @@
    "pos"
   ],
   "fim": null,
-  "loc": "online",
+  "loc": "Online",
   "ing": null,
-  "x": "Curso gratuito autoinstrucional de 2h sobre análise de métricas em vendas online.",
+  "x": "Curso autoinstrucional gratuito de 2h sobre análise de métricas nas vendas on-line.",
   "u": "https://loja.sebrae.com.br/analise-de-metricas-nas-vendas-on-line-a0jv2000003xaexma2",
-  "s": "Sebrae loja, artesão",
+  "s": "Sebrae Loja - Artesão",
   "temas": [
    "marketing",
    "dados"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Fulbright abre inscrições para bolsa de pesquisa para doutores na área de minerais críticos",
+  "t": "Seja mestre na gestão do seu tempo",
+  "k": "empreender",
+  "n": [
+   "em",
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Online",
+  "ing": null,
+  "x": "Curso autoinstrucional gratuito de 2h sobre gestão do tempo, na categoria Empreendedorismo.",
+  "u": "https://loja.sebrae.com.br/seja-mestre-na-gest-o-do-seu-tempo-a0jv2000003x8jbmay",
+  "s": "Sebrae Loja - Artesão",
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Desenquadramento do MEI e novas possibilidades de tributação",
+  "k": "empreender",
+  "n": [
+   "em",
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Online",
+  "ing": null,
+  "x": "Curso online gratuito de 2h sobre desenquadramento do MEI e possibilidades de tributação, na categoria Leis.",
+  "u": "https://loja.sebrae.com.br/desenquadramento-do-mei-e-novas-possibilidades-de-tributac-o-a0jv2000000h5ccmaq",
+  "s": "Sebrae Loja - Artesão",
+  "temas": [
+   "direito",
+   "financas"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Como ter ideias criativas e inovar na prática?",
+  "k": "empreender",
+  "n": [
+   "em",
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Online",
+  "ing": null,
+  "x": "Curso online gratuito de 1h sobre criatividade e inovação na prática, na categoria Inovação.",
+  "u": "https://loja.sebrae.com.br/como-ter-ideias-criativas-e-inovar-na-pratica-1-372000025980",
+  "s": "Sebrae Loja - Artesão",
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Fulbright Brasil: bolsas de pesquisa para doutores em terras raras e minerais críticos (Ames National Laboratory)",
   "k": "bolsa",
   "n": [
    "pos"
   ],
   "fim": "2027-01-31",
-  "loc": "Ames National Laboratory, Estados Unidos",
+  "loc": "Estados Unidos (Ames National Laboratory)",
   "ing": null,
-  "x": "Bolsa de nove meses para pesquisa com doutores brasileiros em terras raras e minerais críticos, com US$ 4.000 mensais, auxílio instalação e passagem aérea.",
-  "u": "https://fulbright.org.br/bolsas-para-brasileiros/pesquisa-em-minerais-criticos-no-ames-national-laboratory/",
-  "s": "Oportunidades Internacionais UFSC",
+  "x": "Quatro bolsas de nove meses para doutores brasileiros em pesquisa sobre terras raras e minerais críticos, com US$ 4.000 mensais, auxílio instalação de US$ 2.000, passagem aérea e seguro.",
+  "u": "https://fulbright.org.br/bolsas-para-brasileiros/pesquisa-em-minerais-criticos-no-ames-national-laboratory/?utm_source=Universidades&utm_campaign=86712dab30-AMES_+STEM_Universidades&utm_medium=email&utm_term=0_-80a9a650a4-78175849",
+  "s": "UFSC - Oportunidades Internacionais",
   "temas": [
-   "engenharia"
+   "engenharia",
+   "ambiente"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Bolsa Erasmus Mundus Joint Master RESCO (Renewable Energy and Sustainable Construction)",
+  "t": "Erasmus Mundus Joint Master RESCO (Renewable Energy and Sustainable Construction)",
   "k": "bolsa",
   "n": [
    "pos"
   ],
   "fim": null,
   "loc": "Hungria, Espanha, Portugal e França",
-  "ing": 2,
-  "x": "Mestrado de dois anos com mobilidade entre quatro países europeus, auxílio mensal de 1.400 euros por 24 meses e isenção de taxas; exige graduação em áreas de engenharia ou arquitetura.",
+  "ing": 1,
+  "x": "Mestrado de dois anos em energias renováveis e construção sustentável, com mobilidade entre quatro países europeus, bolsa mensal de 1.400 euros por 24 meses e isenção de taxas. Inscrições previstas para 16/11/2026; prazo final não informado.",
   "u": "https://resco-master.eu/",
-  "s": "Oportunidades Internacionais UFSC",
+  "s": "UFSC - Oportunidades Internacionais",
   "temas": [
    "engenharia",
    "ambiente"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Candidaturas abertas para mestrados da Universidade de Macau no ano letivo 2027/2028",
-  "k": "bolsa",
+  "t": "Mestrados da Universidade de Macau (ano letivo 2027/2028)",
+  "k": "pos",
   "n": [
    "pos"
   ],
   "fim": "2027-04-30",
   "loc": "Macau, China",
   "ing": null,
-  "x": "Inscrições para mestrados em diversas áreas, com inglês como principal língua de ensino, e bolsas de estudo para candidatos com mérito.",
+  "x": "Candidaturas para estudantes internacionais em mestrados com ensino principalmente em inglês; a universidade oferece bolsas de estudo para candidatos com mérito.",
   "u": "https://oportunidadesinternacionais.ufsc.br/2026/10/28/china-candidaturas-abertas-para-mestrados-da-universidade-de-macau-no-ano-letivo-de-20272028/",
-  "s": "Oportunidades Internacionais UFSC",
+  "s": "UFSC - Oportunidades Internacionais",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Programa Chevening: bolsas de mestrado em universidades do Reino Unido",
+  "t": "Chevening Scholarship (mestrado no Reino Unido)",
   "k": "bolsa",
   "n": [
    "pos"
@@ -2624,153 +2956,49 @@
   "fim": null,
   "loc": "Reino Unido",
   "ing": null,
-  "x": "Bolsas do governo britânico para mestrado, cobrindo mensalidades, passagens, visto e auxílio mensal; exige diploma de graduação, dois anos de experiência profissional e potencial de liderança.",
+  "x": "Bolsa do Governo do Reino Unido para mestrado em universidades britânicas, cobrindo mensalidades, passagens, visto e auxílio mensal. Requer diploma de graduação, dois anos de experiência profissional e potencial de liderança. Prazo não informado no texto.",
   "u": "https://www.chevening.org/",
-  "s": "Oportunidades Internacionais UFSC",
+  "s": "UFSC - Oportunidades Internacionais",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Chevening Scholarships (mestrado no Reino Unido)",
-  "k": "bolsa",
+  "t": "CAPES lança projeto inédito que conecta programas de pós-graduação de todo o país",
+  "k": "pos",
   "n": [
    "pos"
   ],
   "fim": null,
-  "loc": "Reino Unido",
-  "ing": 2,
-  "x": "Bolsa do programa de bolsas internacionais do governo do Reino Unido para mestrado acadêmico de um ano no Reino Unido. Candidaturas para 2027-2028 estão encerradas; o texto não informa novo prazo.",
-  "u": "https://www.chevening.org/scholarships/",
-  "s": "Chevening Brasil",
+  "loc": null,
+  "ing": null,
+  "x": "Projeto que reúne nove componentes curriculares de mestrado e doutorado, com até 2,7 mil vagas para estudantes de diferentes universidades brasileiras.",
+  "u": "https://www.gov.br/capes/pt-br/assuntos/noticias/capes-lanca-projeto-inedito-que-conecta-programas-de-pos-graduacao-de-todo-o-pais",
+  "s": "Capes",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Gates Cambridge Scholarships",
-  "k": "bolsa",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Cambridge, Reino Unido",
-  "ing": 2,
-  "x": "Bolsa internacional de pós-graduação na Universidade de Cambridge para estudantes com potencial de liderança social e desejo de melhorar a vida de outras pessoas.",
-  "u": "https://www.gatescambridge.org/apply/",
-  "s": "Gates Cambridge",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Edital de Bolsa de Iniciação Científica (IC) 2026",
-  "k": "bolsa",
+  "t": "Estágio em Administração (Recepção)",
+  "k": "estagio",
   "n": [
    "grad"
   ],
   "fim": null,
-  "loc": "Estado do Rio de Janeiro",
+  "loc": "Macaé - RJ",
   "ing": null,
-  "x": "Chamada da FAPERJ para bolsas de Iniciação Científica que reforçam a formação de alunos de graduação. As submissões são feitas pelo SisFAPERJ, com limite de uma por orientador.",
-  "u": "https://www.faperj.br/?id=64.5.0",
-  "s": "FAPERJ",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Mestrado Profissional PPGTDS - Seleção Turma 2027",
-  "k": "pos",
-  "n": [
-   "pos"
+  "x": "Estágio na área de administração, na função de recepção, em modelo presencial.",
+  "u": "https://pessemdor.gupy.io/job/eyJqb2JJZCI6MTI5ODg0MzQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
   ],
-  "fim": null,
-  "loc": "Rio de Janeiro, RJ (NIDES/UFRJ)",
-  "ing": null,
-  "x": "Processo seletivo do mestrado profissional PPGTDS com inscrição, prova escrita, avaliação de memorial e pré-projeto.",
-  "u": "https://forms.tic.ufrj.br/index.php/679382?lang=pt-BR",
-  "s": "PPGTDS, UFRJ",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Especialização em Tecnologia Social - Seleção Turma 2026-2027",
-  "k": "pos",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro, RJ (NIDES/UFRJ)",
-  "ing": null,
-  "x": "Processo seletivo para a especialização em Tecnologia Social, com homologações, resultados e etapa de validação das vagas afirmativas.",
-  "u": "https://drive.google.com/drive/folders/11Z7cp9xYzmpz6oLSizx4_fXKqMyMYsCQ?usp=drive_link",
-  "s": "PPGTDS, UFRJ",
-  "temas": [
-   "educacao"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Mestrado Profissional em Administração de Empresas - turma 2027 (processo seletivo)",
-  "k": "pos",
-  "n": [
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Processo seletivo para a turma de 2027 do Mestrado Profissional em Administração, com edital e diretrizes disponíveis. O curso combina excelência acadêmica, aplicação prática e corpo docente com experiência de mercado.",
-  "u": "https://iag.puc-rio.br/curso/mestrado-profissional/",
-  "s": "PUC-Rio - IAG Escola de Negócios",
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "2027/1 - Mudança Especial de Curso e de Campus/Polo",
-  "k": "acesso",
-  "n": [
-   "em"
-  ],
-  "fim": "2027-01-11",
-  "loc": "UFRJ (cursos de graduação presenciais)",
-  "ing": null,
-  "x": "Processo seletivo para mudança especial de curso e/ou de campus/polo em cursos presenciais da UFRJ para o 1º período letivo de 2027. Inscrições de 04/01/2027 às 10h a 11/01/2027 às 16h.",
-  "u": "https://acessograduacao.ufrj.br/periodo-2027-1/2027-1-mudanca-especial-de-curso-e-de-campus-polo/inscricoes-mudanca-especial-de-curso-e-de-campus-polo-2027-1",
-  "s": "Acesso à graduação da UFRJ",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "2027/1 - Reingresso Especial na UFRJ",
-  "k": "acesso",
-  "n": [
-   "em"
-  ],
-  "fim": "2027-01-11",
-  "loc": "UFRJ (cursos de graduação presenciais)",
-  "ing": null,
-  "x": "Processo seletivo de reingresso especial em cursos de graduação presenciais da UFRJ para o 1º período letivo de 2027. Inscrições de 04/01/2027 às 10h a 11/01/2027 às 16h.",
-  "u": "https://acessograduacao.ufrj.br/periodo-2027-1/2027-1-reingresso-especial-na-ufrj/inscricoes-reingresso-especial-na-ufrj-2027-1",
-  "s": "Acesso à graduação da UFRJ",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "2027/1 - Transferência Externa Especial",
-  "k": "acesso",
-  "n": [
-   "em"
-  ],
-  "fim": "2027-01-11",
-  "loc": "UFRJ (cursos de graduação presenciais)",
-  "ing": null,
-  "x": "Processo seletivo de transferência externa especial para ingresso em cursos de graduação presenciais da UFRJ para o 1º período letivo de 2027. Inscrições de 04/01/2027 às 10h a 11/01/2027 às 16h.",
-  "u": "https://acessograduacao.ufrj.br/periodo-2027-1/2027-1-transferencia-externa-especial/inscricoes-transferencia-externa-especial-2027-1",
-  "s": "Acesso à graduação da UFRJ",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio em Infraestrutura e Suporte de TI | Labs",
+  "t": "Assistente de Turma (Estágio) - Colégio Notre Dame Ipanema",
   "k": "estagio",
   "n": [
    "grad"
@@ -2778,233 +3006,267 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Estágio em infraestrutura e suporte de TI na área Labs da AZZAS 2154. Modelo híbrido.",
-  "u": "https://azzasfashion.gupy.io/job/eyJqb2JJZCI6MTI4MjUwODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
+  "x": "Estágio de assistente de turma no Colégio Notre Dame Ipanema, em modelo presencial.",
+  "u": "https://redenotredameeducacao.gupy.io/job/eyJqb2JJZCI6MTI5NTYxMTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "educacao"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "ESTÁGIO ADMINISTRATIVO - CAMPOS DOS GOYTACAZES",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Campos dos Goytacazes - RJ",
+  "ing": null,
+  "x": "Estágio administrativo em Campos dos Goytacazes, em modelo presencial, pelo Programa de Estágio Talentos Barcelos.",
+  "u": "https://talentosbarcelos.gupy.io/job/eyJqb2JJZCI6MTI5MzU4NjksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio em Comunicação Interna - RH | Rio de Janeiro/RJ",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Estágio em comunicação interna na área de RH, em modelo presencial, pelo Programa Geração Cyrela.",
+  "u": "https://geracaocyrela.gupy.io/job/eyJqb2JJZCI6MTI5ODE5NTgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Nossa Origem - Estágio Nível Superior 2027 (vagas para Rio de Janeiro e Alagoas)",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Programa de estágio de nível superior para 2027, com vagas para Rio de Janeiro e Alagoas, em modelo presencial.",
+  "u": "https://programaestagioorigem.gupy.io/job/eyJqb2JJZCI6MTI5Nzg2OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio em HR Business Partner - Vaga afirmativa p/pessoas pretas, pardas e/ou indígenas",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Estágio de HR Business Partner em modelo híbrido, com vaga afirmativa para pessoas pretas, pardas e/ou indígenas.",
+  "u": "https://bat.gupy.io/job/eyJqb2JJZCI6MTI5NjQxMzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "negra"
+  ],
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio Técnico (vaga 1)",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Macaé - RJ",
+  "ing": null,
+  "x": "Estágio técnico em Macaé, em modelo presencial, na Trabalhe na Mills.",
+  "u": "https://mills.gupy.io/job/eyJqb2JJZCI6MTI5NzM2NTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio Técnico (vaga 2)",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Macaé - RJ",
+  "ing": null,
+  "x": "Estágio técnico em Macaé, em modelo presencial, na Trabalhe na Mills.",
+  "u": "https://mills.gupy.io/job/eyJqb2JJZCI6MTI5NzM3MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio Técnico (vaga 3)",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Macaé - RJ",
+  "ing": null,
+  "x": "Estágio técnico em Macaé, em modelo presencial, na Trabalhe na Mills.",
+  "u": "https://mills.gupy.io/job/eyJqb2JJZCI6MTI5NzM2OTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágio - Atração de Talentos",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Estágio de atração de talentos da MRO em modelo híbrido.",
+  "u": "https://mroativa.gupy.io/job/eyJqb2JJZCI6MTI5NzQzNTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Pessoa Estagiária de Engenharia Civil - Centro/RJ",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Estágio em engenharia civil no Centro do Rio de Janeiro, em modelo presencial, na Cury Construtora.",
+  "u": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI5NTk3NTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "ESTÁGIO - SAÚDE OCUPACIONAL",
+  "k": "estagio",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Estágio em saúde ocupacional, em modelo presencial, na Jobssecreat.",
+  "u": "https://jobsecreat.gupy.io/job/eyJqb2JJZCI6MTI5NzM1OTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Gupy (Portal de vagas)",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "saude"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz - Flamengo/RJ",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Vaga de jovem aprendiz em Flamengo/RJ, modelo híbrido, publicada em 04/12/2026.",
+  "u": "https://grupogsh.gupy.io/job/eyJqb2JJZCI6MTI5NzAwNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz | Experiência do Cliente (CX)",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Vaga de jovem aprendiz em Experiência do Cliente (CX), modelo híbrido, publicada em 04/12/2026.",
+  "u": "https://vagasgt.gupy.io/job/eyJqb2JJZCI6MTI5ODg1OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "marketing",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz em Segurança da Informação",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Vaga de jovem aprendiz em Segurança da Informação, modelo híbrido, publicada em 03/12/2026.",
+  "u": "https://maismobi.gupy.io/job/eyJqb2JJZCI6MTI4MTQzNzAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
   "af": [
    "pcd"
   ],
   "temas": [
    "tecnologia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Pessoa Estagiária de Engenharia Civil - Zona Norte/RJ",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio em Engenharia Civil na Zona Norte do Rio de Janeiro, presencial, da Cury Construtora.",
-  "u": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI5NDg5MzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio em Design de Interiores para Imóveis de Temporada",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio em design de interiores para imóveis de temporada, presencial, da Rio Stays.",
-  "u": "https://vaga-ja.com/vagas/rio-stays-ltda/estagio-em-design-de-interiores-para-imoveis-de-temporada-2?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": null,
-  "temas": [
-   "design"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio em Qualidade",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Niterói - RJ",
-  "ing": null,
-  "x": "Estágio na área de Qualidade da Gurumê, presencial, em Niterói.",
-  "u": "https://gurume.gupy.io/job/eyJqb2JJZCI6MTI5NTc1NTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "#1 Programa de Estágio Foresea 2027.1 (Escritório Macaé)",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Macaé - RJ",
-  "ing": null,
-  "x": "Programa de estágio Foresea 2027.1 para o escritório de Macaé, presencial.",
-  "u": "https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTUyNSwInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "#1 Programa de Estágio Foresea 2027.1 (Escritório Rio de Janeiro)",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Programa de estágio Foresea 2027.1 para o escritório do Rio de Janeiro, presencial.",
-  "u": "https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTU0ODYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio em Contabilidade | Rio de Janeiro/RJ",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio na área de Contabilidade da Strattner, presencial, no Rio de Janeiro.",
-  "u": "https://strattner.gupy.io/job/eyJqb2JJZCI6MTI5NTA2OTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "financas"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Pessoa estagiaria de Engenharia Civil - Obras RJ.",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Niterói - RJ",
-  "ing": null,
-  "x": "Estágio em Engenharia Civil na área de obras da Cury Construtora, presencial, em Niterói.",
-  "u": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI5NDE3MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio Atuarial | Rio de Janeiro-RJ",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio em atuária no Grupo MAG, modelo híbrido, no Rio de Janeiro.",
-  "u": "https://grupomag.gupy.io/job/eyJqb2JJZCI6MTI5MTUxOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "financas"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Pessoa Estagiária Incorporação",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio na área de incorporação imobiliária da Cury Construtora, presencial, no Rio de Janeiro.",
-  "u": "https://cury.gupy.io/job/eyJqb2JJZCI6MTI4ODg3NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estágio em Assistência Técnica | Rio de Janeiro/RJ",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Estágio em assistência técnica da Geração Cyrela, presencial, no Rio de Janeiro.",
-  "u": "https://geracaocyrela.gupy.io/job/eyJqb2JJZCI6MTI5MzM1OTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Estagiário/Estagiária I Téc. de Manutenção | Cervejaria Piraí",
-  "k": "estagio",
-  "n": [
-   "grad"
-  ],
-  "fim": null,
-  "loc": "Piraí - RJ",
-  "ing": null,
-  "x": "Estágio técnico de manutenção na Cervejaria Piraí da Ambev, presencial.",
-  "u": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTI5MzExNTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Jovem Aprendiz - DP",
+  "t": "Jovem Aprendiz de RH | Jardim Botânico",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3012,16 +3274,17 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz no Departamento Pessoal da OH BOY! SACADA, presencial. Publicada em 30/11/2026.",
-  "u": "https://sacadaeohboy.gupy.io/job/eyJqb2JJZCI6MTI5NjAzMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz de RH no Jardim Botânico, presencial, publicada em 03/12/2026.",
+  "u": "https://sinergiaeducacao.gupy.io/job/eyJqb2JJZCI6MTI5ODM4NzMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "temas": [
-   "negocios"
+   "negocios",
+   "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Jovem Aprendiz - Distribuição",
+  "t": "Jovem Aprendiz Administrativo - RJ (BRASIF MÁQUINAS)",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3029,8 +3292,8 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz na área de Distribuição da Confidencial, modelo híbrido. Publicada em 30/11/2026.",
-  "u": "https://c-onfidencial.gupy.io/job/eyJqb2JJZCI6MTI5NjAxNjIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz administrativo, presencial, publicada em 03/12/2026.",
+  "u": "https://brasifmaquinas.gupy.io/job/eyJqb2JJZCI6MTI5ODM2NDMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "af": [
    "pcd"
@@ -3038,10 +3301,10 @@
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "#1 Programa Jovem Aprendiz 2027.1 [Rio de Janeiro]",
+  "t": "Jovem Aprendiz Aeroporto | Rio de Janeiro",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3049,35 +3312,19 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Programa Jovem Aprendiz 2027.1 da Foresea em Rio de Janeiro, presencial. Publicado em 27/11/2026.",
-  "u": "https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTU2MTUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz em aeroporto, presencial, publicada em 03/12/2026.",
+  "u": "https://golcarreiras.gupy.io/job/eyJqb2JJZCI6MTI5ODI5MzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "af": [
    "pcd"
   ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
+  "temas": [
+   "turismo"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "#1 Programa Jovem Aprendiz 2027.1 [Macaé]",
-  "k": "aprendiz",
-  "n": [
-   "em"
-  ],
-  "fim": null,
-  "loc": "Macaé - RJ",
-  "ing": null,
-  "x": "Programa Jovem Aprendiz 2027.1 da Foresea em Macaé, presencial. Publicado em 27/11/2026.",
-  "u": "https://foresea.gupy.io/job/eyJqb2JJZCI6MTI5NTU1OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Jovem Aprendiz - Marketing",
+  "t": "Jovem Aprendiz | CRM (OH BOY! SACADA)",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3085,19 +3332,16 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz na área de Marketing da Aviator, presencial. Publicada em 27/11/2026.",
-  "u": "https://aviator.gupy.io/job/eyJqb2JJZCI6MTI5NTM5NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz em CRM, presencial, publicada em 03/12/2026.",
+  "u": "https://sacadaeohboy.gupy.io/job/eyJqb2JJZCI6MTI5NzkzOTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
   "temas": [
    "marketing"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Jovem Aprendiz - Gestão e Performance",
+  "t": "Jovem Aprendiz | Fornecimento (OH BOY! SACADA)",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3105,8 +3349,25 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz em Gestão e Performance da Iguá Saneamento, presencial. Publicada em 27/11/2026.",
-  "u": "https://vemserigua.gupy.io/job/eyJqb2JJZCI6MTI5MTI4NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz em Fornecimento, presencial, publicada em 03/12/2026.",
+  "u": "https://sacadaeohboy.gupy.io/job/eyJqb2JJZCI6MTI5NzkzNzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz - Administrativo (Queimados - RJ)",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": "Queimados - RJ",
+  "ing": null,
+  "x": "Vaga de jovem aprendiz administrativo em Queimados, presencial, publicada em 02/12/2026.",
+  "u": "https://grupolimppano.gupy.io/job/eyJqb2JJZCI6MTI5NzcxOTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "af": [
    "pcd"
@@ -3114,10 +3375,10 @@
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Jovem Aprendiz Administrativo",
+  "t": "FOXTON | Jovem Aprendiz | Shopping Leblon",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3125,8 +3386,8 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz administrativo na Iguá Saneamento, presencial. Publicada em 27/11/2026.",
-  "u": "https://vemserigua.gupy.io/job/eyJqb2JJZCI6MTI5MDAyMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz no Shopping Leblon, presencial, publicada em 02/12/2026.",
+  "u": "https://foxton.gupy.io/job/eyJqb2JJZCI6MTI5NzM3MjgsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "af": [
    "pcd"
@@ -3134,10 +3395,10 @@
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Jovem Aprendiz - Grupo Real",
+  "t": "Jovem Aprendiz Administrativo - Rio de Janeiro (Concrejato Engenharia)",
   "k": "aprendiz",
   "n": [
    "em"
@@ -3145,121 +3406,424 @@
   "fim": null,
   "loc": "Rio de Janeiro - RJ",
   "ing": null,
-  "x": "Vaga de jovem aprendiz no Grupo Real, presencial. Publicada em 27/11/2026.",
-  "u": "https://gruporeal.gupy.io/job/eyJqb2JJZCI6MTI5NTA0NDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "FARM | Jovem Aprendiz | NORTE SHOPPING",
-  "k": "aprendiz",
-  "n": [
-   "em"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Vaga de jovem aprendiz na loja FARM do Norte Shopping, presencial. Publicada em 26/11/2026.",
-  "u": "https://farm.gupy.io/job/eyJqb2JJZCI6MTI5MjkxMTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Jovem Aprendiz - Gaudium",
-  "k": "aprendiz",
-  "n": [
-   "em"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Vaga de jovem aprendiz na Gaudium, modelo híbrido. Publicada em 26/11/2026.",
-  "u": "https://gaudium.gupy.io/job/eyJqb2JJZCI6MTI5NTAxNzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "JOVEM APRENDIZ - LOJA NVS NOVA AMERICA",
-  "k": "aprendiz",
-  "n": [
-   "em"
-  ],
-  "fim": null,
-  "loc": "Rio de Janeiro - RJ",
-  "ing": null,
-  "x": "Vaga de jovem aprendiz na loja NVS Nova America da Fisia Talentos, presencial. Publicada em 26/11/2026.",
-  "u": "https://fisiatalentos.gupy.io/job/eyJqb2JJZCI6MTI5NDY3ODQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Jovem Aprendiz | Samer",
-  "k": "aprendiz",
-  "n": [
-   "em"
-  ],
-  "fim": null,
-  "loc": "Resende - RJ",
-  "ing": null,
-  "x": "Vaga de jovem aprendiz na Rede D'Or em Resende, presencial. Publicada em 26/11/2026.",
-  "u": "https://aprendizrededor.gupy.io/job/eyJqb2JJZCI6MTI5NDc2MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "328887 - TRAINEE MAQUINISTA VIAGEM",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Belo Horiz... - MG",
-  "ing": null,
-  "x": "Programa trainee para maquinista de viagem na VLI, vaga efetiva presencial.",
-  "u": "https://vli-vagas-externas.gupy.io/job/eyJqb2JJZCI6MTI5NTcwMTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Programa de Trainee em Mecatrônica (Duale Ausbildung) 2027 - Certificação Internacional",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "São Bernar... - SP",
-  "ing": null,
-  "x": "Programa trainee em mecatrônica da B. GROB do Brasil, com formação dual e certificação internacional, presencial.",
-  "u": "https://carreiragrob.gupy.io/job/eyJqb2JJZCI6MTI5NjIxMjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de jovem aprendiz administrativo, presencial, publicada em 02/12/2026.",
+  "u": "https://concrejato.gupy.io/job/eyJqb2JJZCI6MTI5NTY1NTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
   "af": [
    "pcd"
   ],
   "temas": [
-   "tecnologia",
+   "engenharia",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz Administrativo - Rio de Janeiro (Concrejato Engenharia) - 2ª vaga",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": "Rio de Janeiro - RJ",
+  "ing": null,
+  "x": "Segunda vaga de jovem aprendiz administrativo, presencial, publicada em 02/12/2026.",
+  "u": "https://concrejato.gupy.io/job/eyJqb2JJZCI6MTI5MDQ4MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia",
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz (programa)",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://jovemaprendizgf4.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz - Dexco",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz da Dexco listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://dexcoaprendiz.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Jovem Aprendiz CN",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://aprendizcn.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Grupo Autoglass Jovem Aprendiz",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://autoglassjovemaprendiz.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Rede D'Or | Jovem Aprendiz",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://aprendizrededor.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [
+   "saude"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "OXXO Brasil - Jovem Aprendiz",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://aprendizoxxobrasil.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Jovem Aprendiz Impacto Bioenergia",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://aprendizimpactobioenergia.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [
+   "ambiente"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Estágios e Jovem Aprendiz",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de estágios e jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://enjovemaprendiz.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa Jovem Aprendiz | Grupo Marista",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de jovem aprendiz listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://jovemaprendizgrupomarista.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [
+   "educacao"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "CLAMED Aprendiz",
+  "k": "aprendiz",
+  "n": [
+   "em"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Página de programa de aprendizagem listada em Empresas; sem detalhes de vaga no texto.",
+  "u": "https://clamedaprendiz.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
+  "s": "Portal Gupy",
+  "temas": [
+   "saude"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "SENAI | Programa Trainee – Instrutor(a) de Educação Profissional Básica – Eletroeletrônica (Sistemas Elétricos)",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Colatina - ES",
+  "ing": null,
+  "x": "Programa trainee para instrutor(a) de educação profissional básica em eletroeletrônica (sistemas elétricos), presencial.",
+  "u": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzI0NDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "educacao",
    "engenharia"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Trainee 2027 - Engenharia",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Fortaleza - CE",
+  "ing": null,
+  "x": "Programa de trainee 2027 na área de engenharia da KW Brasil, presencial.",
+  "u": "https://kwbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODc4MTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Trainee 2027 - Engenharia",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "São Luís - MA",
+  "ing": null,
+  "x": "Programa de trainee 2027 na área de engenharia da KW Brasil, presencial.",
+  "u": "https://kwbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODc1MTMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Trainee 2027 - Engenharia",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Barcarena - PA",
+  "ing": null,
+  "x": "Programa de trainee 2027 na área de engenharia da KW Brasil, presencial.",
+  "u": "https://kwbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODc0OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Programa de Trainee 2027 - Engenharia",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Serra - ES",
+  "ing": null,
+  "x": "Programa de trainee 2027 na área de engenharia da KW Brasil, presencial.",
+  "u": "https://kwbrasil.gupy.io/job/eyJqb2JJZCI6MTI5ODc0ODEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "engenharia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Psicólogo Trainee",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Salvador - BA",
+  "ing": null,
+  "x": "Vaga de trainee para psicólogo na Prodal Saúde, presencial.",
+  "u": "https://prodalsaude.gupy.io/job/eyJqb2JJZCI6MTI5ODY5NzEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "saude"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "SENAI | Programa Trainee – Instrutor(a) de Educação Profissional Técnica – Tecnologia da Informação",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Linhares - ES",
+  "ing": null,
+  "x": "Programa trainee para instrutor(a) de educação profissional técnica em tecnologia da informação, presencial.",
+  "u": "https://findes.gupy.io/job/eyJqb2JJZCI6MTI5NzIyMjAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "temas": [
+   "educacao",
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Gerente de Plantão Trainee (Cristal - Porto Alegre/RS)",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Porto Alegre - RS",
+  "ing": null,
+  "x": "Vaga de trainee para gerente de plantão no McDonald's, presencial, efetivo.",
+  "u": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTI5ODQzMDcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Gerente de Plantão Trainee (Jardim São Rafael - São Paulo/SP)",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "São Paulo - SP",
+  "ing": null,
+  "x": "Vaga de trainee para gerente de plantão no McDonald's, presencial, efetivo.",
+  "u": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTI5ODQyNTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Consultor de Vendas Trainee Claro - Rio Preto Shopping",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "São José do Rio Preto - SP",
+  "ing": null,
+  "x": "Vaga de trainee em vendas na Claro (Grupo HS), presencial, efetivo.",
+  "u": "https://hstelecom.gupy.io/job/eyJqb2JJZCI6MTI5ODIyMDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "negocios"
+  ],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Administrador de Sistemas Trainee (NOC) - Temporário",
+  "k": "emprego",
+  "n": [
+   "grad",
+   "pos"
+  ],
+  "fim": null,
+  "loc": "Remoto",
+  "ing": null,
+  "x": "Vaga temporária de trainee como administrador de sistemas (NOC) na Edge.UOL, remoto.",
+  "u": "https://edgeuol.gupy.io/job/eyJqb2JJZCI6MTI5Nzk5NzcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "s": "Portal Gupy",
+  "af": [
+   "pcd"
+  ],
+  "temas": [
+   "tecnologia"
+  ],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Vendedor Trainee",
@@ -3269,205 +3833,15 @@
    "pos"
   ],
   "fim": null,
-  "loc": "Palmas - TO",
+  "loc": "Poços de C... - MG",
   "ing": null,
-  "x": "Programa trainee de vendas da Baterias Moura, vaga efetiva presencial.",
-  "u": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5NjA2NjUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+  "x": "Vaga de trainee em vendas na Baterias Moura, presencial, efetivo.",
+  "u": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5NTM4NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
   "s": "Portal Gupy",
-  "af": [],
-  "temas": [
-   "negocios",
-   "marketing"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Gerente de Plantão Trainee (Rio Abaixo - Itupeva/SP)",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Itupeva - SP",
-  "ing": null,
-  "x": "Programa trainee de gerência de plantão no McDonald's (Arcos Dorados), vaga efetiva presencial.",
-  "u": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTI5NTg4NDEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
   "temas": [
    "negocios"
   ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Gerente de Plantão Trainee (Bosque da Saúde - Cuiabá/MT)",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Cuiabá - MT",
-  "ing": null,
-  "x": "Programa trainee de gerência de plantão no McDonald's (Arcos Dorados), vaga efetiva presencial.",
-  "u": "https://restaurantemc.gupy.io/job/eyJqb2JJZCI6MTI5NTg3OTIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Trainee de Auditoria - Curitiba",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Curitiba - PR",
-  "ing": null,
-  "x": "Programa trainee de auditoria da RSM, modelo híbrido, vaga efetiva.",
-  "u": "https://rsmbrasil.gupy.io/job/eyJqb2JJZCI6MTI5NDczNTcsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "financas",
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Vendedor(a) Trainee Externo - Presidente Prudente/SP",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Presidente... - SP",
-  "ing": null,
-  "x": "Programa trainee de vendas externas da Baterias Moura, vaga efetiva presencial.",
-  "u": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5NDIzNjQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [],
-  "temas": [
-   "negocios",
-   "marketing"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Engenheiro Trainee | Guaianases - SP",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "São Paulo - SP",
-  "ing": null,
-  "x": "Programa trainee de engenharia da HM Engenharia, vaga efetiva presencial.",
-  "u": "https://hmengenharia.gupy.io/job/eyJqb2JJZCI6MTI5NTUyMTAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Engenheiro Trainee | Osasco - SP",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Osasco - SP",
-  "ing": null,
-  "x": "Programa trainee de engenharia da HM Engenharia, vaga efetiva presencial.",
-  "u": "https://hmengenharia.gupy.io/job/eyJqb2JJZCI6MTI5NTUxMDAsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Vendedor Trainee - Sorocaba",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Sorocaba - SP",
-  "ing": null,
-  "x": "Programa trainee de vendas da Baterias Moura, vaga efetiva presencial.",
-  "u": "https://redemoura.gupy.io/job/eyJqb2JJZCI6MTI5Mzk4NDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [],
-  "temas": [
-   "negocios",
-   "marketing"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Engenheiro Trainee | Barra Funda - SP",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "São Paulo - SP",
-  "ing": null,
-  "x": "Programa trainee de engenharia da HM Engenharia, vaga efetiva presencial.",
-  "u": "https://hmengenharia.gupy.io/job/eyJqb2JJZCI6MTI5NTM5OTEsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Operador trainee - Stand up pouche",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": "Cabreúva - SP",
-  "ing": null,
-  "x": "Programa trainee de operação na Zaraplast, vaga efetiva presencial.",
-  "u": "https://zaraplast.gupy.io/job/eyJqb2JJZCI6MTI5NTMyMzYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-  "s": "Portal Gupy",
-  "af": [
-   "pcd"
-  ],
-  "temas": [
-   "engenharia"
-  ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Programa Trainee #GrupoSolví",
@@ -3479,29 +3853,11 @@
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Programa de trainee do Grupo Solví.",
+  "x": "Programa de trainee do Grupo Solví; detalhes não informados no texto.",
   "u": "https://programatraineesolvi.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
   "s": "Portal Gupy",
   "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Programa de Trainee SLC Agrícola",
-  "k": "emprego",
-  "n": [
-   "grad",
-   "pos"
-  ],
-  "fim": null,
-  "loc": null,
-  "ing": null,
-  "x": "Programa de trainee da SLC Agrícola.",
-  "u": "https://traineeslcagricola.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
-  "s": "Portal Gupy",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Programa Coordenador Trainee Transpanorama Transportes",
@@ -3513,13 +3869,11 @@
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Programa de trainee para coordenador na Transpanorama Transportes.",
+  "x": "Programa de trainee para coordenador na Transpanorama Transportes; detalhes não informados no texto.",
   "u": "https://traineetranspanorama.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
   "s": "Portal Gupy",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Programa Trainee Gerente de Plantão – McDonald's",
@@ -3531,13 +3885,11 @@
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Programa de trainee para gerente de plantão no McDonald's.",
+  "x": "Programa de trainee para gerente de plantão do McDonald's; detalhes não informados no texto.",
   "u": "https://mcdonaldstraineegp.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
   "s": "Portal Gupy",
-  "temas": [
-   "negocios"
-  ],
-  "coletado_em": "2026-11-30"
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
   "t": "Instituto Infnet - Venha ser estagiário ou trainee!",
@@ -3549,110 +3901,105 @@
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Oportunidades de estágio e trainee no Instituto Infnet.",
+  "x": "Oportunidades de estágio e trainee no Instituto Infnet; detalhes não informados no texto.",
   "u": "https://estagio-e-trainee-infnet.gupy.io/eyJzb3VyY2UiOiJndXB5X3BvcnRhbCJ9",
   "s": "Portal Gupy",
   "temas": [
    "educacao"
   ],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Dezembro começa com 8 processos seletivos de estágio para estudantes de nível médio, técnico, superior e pós-graduação",
-  "k": "estagio",
+  "t": "Programa Nossa Bolsa: 1.009 vagas gratuitas em 35 graduações",
+  "k": "bolsa",
   "n": [
-   "em",
+   "grad"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "Inscrições abertas desde 2/12 para 1.009 vagas gratuitas em 35 graduações.",
+  "u": "https://blog.pensarcursos.com.br/programa-nossa-bolsa-abre-inscricoes-nesta-quarta-2-para-1-009-vagas-gratuitas-em-35-graduacoes/",
+  "s": "Pensar Cursos",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "Instituto Federal oferece 186 vagas em graduações gratuitas",
+  "k": "acesso",
+  "n": [
+   "grad"
+  ],
+  "fim": null,
+  "loc": null,
+  "ing": null,
+  "x": "186 vagas em graduações gratuitas; aceita notas do Enem de 2017 a 2025.",
+  "u": "https://blog.pensarcursos.com.br/instituto-federal-oferece-186-vagas-em-graduacoes-gratuitas-e-aceita-notas-do-enem-de-2017-a-2025/",
+  "s": "Pensar Cursos",
+  "temas": [],
+  "coletado_em": "2026-12-04"
+ },
+ {
+  "t": "USP divulga edital com bolsas de até R$ 1 mil mensais para 2027",
+  "k": "bolsa",
+  "n": [
    "grad",
    "pos"
   ],
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Oito processos seletivos de estágio abertos em dezembro para estudantes de nível médio, técnico, superior e pós-graduação.",
-  "u": "https://blog.pensarcursos.com.br/dezembro-comeca-com-8-processos-seletivos-de-estagio-para-estudantes-de-nivel-medio-tecnico-superior-e-pos-graduacao-confira/",
+  "x": "Bolsas de até R$ 1 mil mensais para estudantes de graduação e pós-graduação em 2027.",
+  "u": "https://blog.pensarcursos.com.br/usp-divulga-edital-com-bolsas-de-ate-r-1-mil-mensais-para-estudantes-de-graduacao-e-pos-graduacao-em-2027/",
   "s": "Pensar Cursos",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Justiça Federal abre inscrições para estágio com bolsa de R$ 1.400",
+  "t": "Estágio de 36 dias na França em 2027 com auxílio de R$ 10 mil",
   "k": "estagio",
   "n": [
    "grad"
   ],
-  "fim": "2026-12-09",
-  "loc": null,
+  "fim": null,
+  "loc": "França",
   "ing": null,
-  "x": "Estágio com bolsa de R$ 1.400 na Justiça Federal para universitários, sem prova, conforme editais.",
-  "u": "https://blog.pensarcursos.com.br/universitarios-tem-ate-9-de-dezembro-para-disputar-estagio-de-r-1-400-na-justica-federal-sem-fazer-prova/",
+  "x": "Estágio de 36 dias na França em 2027 com auxílio de R$ 10 mil para estudantes de graduação.",
+  "u": "https://blog.pensarcursos.com.br/selecao-leva-estudantes-de-graduacao-para-estagio-de-36-dias-na-franca-em-2027-com-auxilio-de-r-10-mil/",
   "s": "Pensar Cursos",
-  "temas": [
-   "direito"
-  ],
-  "coletado_em": "2026-11-30"
+  "temas": [],
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Petrobras vai pagar 1.500 bolsas de R$ 560 por mês a alunas negras de escolas públicas",
+  "t": "Bolsas integrais no UDF",
   "k": "bolsa",
   "n": [
-   "em"
+   "grad"
   ],
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "1.500 bolsas de R$ 560 por mês para alunas negras de escolas públicas.",
-  "u": "https://blog.pensarcursos.com.br/petrobras-vai-pagar-1-500-bolsas-de-r-560-por-mes-a-alunas-negras-de-escolas-publicas-entenda/",
-  "s": "Pensar Cursos",
-  "af": [
-   "negra",
-   "mulher"
-  ],
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "UFMG oferece 2.048 vagas remanescentes na graduação",
-  "k": "acesso",
-  "n": [
-   "grad"
-  ],
-  "fim": "2026-12-29",
-  "loc": null,
-  "ing": null,
-  "x": "2.048 vagas remanescentes na graduação da UFMG; inscrições até 29 de dezembro.",
-  "u": "https://blog.pensarcursos.com.br/ufmg-oferece-2-048-vagas-remanescentes-na-graduacao-inscricoes-vao-ate-29-de-dezembro/",
+  "x": "Bolsas integrais para faculdade sem mensalidade; inscrições abertas.",
+  "u": "https://blog.pensarcursos.com.br/quer-fazer-faculdade-sem-pagar-mensalidade-bolsas-integrais-no-udf-estao-com-inscricoes-abertas/",
   "s": "Pensar Cursos",
   "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  },
  {
-  "t": "Vagas remanescentes do Fies: quais são os próximos prazos a partir de agora?",
-  "k": "acesso",
+  "t": "Pé-de-Meia Licenciaturas: bolsa de R$ 1.050",
+  "k": "bolsa",
   "n": [
    "grad"
   ],
   "fim": null,
   "loc": null,
   "ing": null,
-  "x": "Vagas remanescentes do Fies com próximos prazos ainda não informados no texto.",
-  "u": "https://blog.pensarcursos.com.br/vagas-remanescentes-do-fies-quais-sao-os-proximos-prazos-a-partir-de-agora/",
+  "x": "Reta final para pedir a bolsa de R$ 1.050 do Pé-de-Meia Licenciaturas.",
+  "u": "https://blog.pensarcursos.com.br/pe-de-meia-licenciaturas-entra-na-reta-final-e-estudantes-tem-poucos-dias-para-pedir-a-bolsa-de-r-1-050/",
   "s": "Pensar Cursos",
-  "temas": [],
-  "coletado_em": "2026-11-30"
- },
- {
-  "t": "Instituto Federal oferece 186 vagas em graduações gratuitas e aceita notas do Enem de 2017 a 2025",
-  "k": "acesso",
-  "n": [
-   "grad"
+  "temas": [
+   "educacao"
   ],
-  "fim": null,
-  "loc": null,
-  "ing": null,
-  "x": "186 vagas em graduações gratuitas no Instituto Federal, com aceitação de notas do Enem de 2017 a 2025.",
-  "u": "https://blog.pensarcursos.com.br/instituto-federal-oferece-186-vagas-em-graduacoes-gratuitas-e-aceita-notas-do-enem-de-2017-a-2025/",
-  "s": "Pensar Cursos",
-  "temas": [],
-  "coletado_em": "2026-11-30"
+  "coletado_em": "2026-12-04"
  }
 ]
